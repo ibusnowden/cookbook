@@ -1,0 +1,570 @@
+{
+  "mmbert_hall_small": {
+    "model_path": "runs/mmbert-hallucination-guard-small/final_model",
+    "num_parameters": 140642306,
+    "benchmarks": {
+      "ragtruth_test": {
+        "n": 2700,
+        "roc_auc": 0.864,
+        "accuracy": 0.8081,
+        "hallucination_f1": 0.7179,
+        "faithful_f1": 0.8547,
+        "docs_per_sec": 157.3,
+        "subgroups": {
+          "Data2txt": {
+            "n": 900,
+            "roc_auc": 0.8362,
+            "accuracy": 0.7978
+          },
+          "QA": {
+            "n": 900,
+            "roc_auc": 0.8515,
+            "accuracy": 0.8422
+          },
+          "Summary": {
+            "n": 900,
+            "roc_auc": 0.7264,
+            "accuracy": 0.7844
+          }
+        }
+      },
+      "halueval_test": {
+        "n": 3000,
+        "roc_auc": 0.9866,
+        "accuracy": 0.9427,
+        "hallucination_f1": 0.9429,
+        "faithful_f1": 0.9425,
+        "docs_per_sec": 329.1,
+        "subgroups": {
+          "halueval_dialogue": {
+            "n": 1000,
+            "roc_auc": 0.9524,
+            "accuracy": 0.88
+          },
+          "halueval_qa": {
+            "n": 1000,
+            "roc_auc": 0.9987,
+            "accuracy": 0.988
+          },
+          "halueval_summarization": {
+            "n": 1000,
+            "roc_auc": 0.9882,
+            "accuracy": 0.96
+          }
+        }
+      },
+      "xnli_15lang_test": {
+        "n": 3000,
+        "roc_auc": 0.8588,
+        "accuracy": 0.8,
+        "hallucination_f1": 0.8497,
+        "faithful_f1": 0.7012,
+        "docs_per_sec": 1476.0,
+        "subgroups": {
+          "ar": {
+            "n": 200,
+            "roc_auc": 0.8307,
+            "accuracy": 0.79
+          },
+          "bg": {
+            "n": 200,
+            "roc_auc": 0.8635,
+            "accuracy": 0.81
+          },
+          "de": {
+            "n": 200,
+            "roc_auc": 0.8754,
+            "accuracy": 0.83
+          },
+          "el": {
+            "n": 200,
+            "roc_auc": 0.8644,
+            "accuracy": 0.795
+          },
+          "en": {
+            "n": 200,
+            "roc_auc": 0.9104,
+            "accuracy": 0.85
+          },
+          "es": {
+            "n": 200,
+            "roc_auc": 0.8898,
+            "accuracy": 0.83
+          },
+          "fr": {
+            "n": 200,
+            "roc_auc": 0.8899,
+            "accuracy": 0.83
+          },
+          "hi": {
+            "n": 200,
+            "roc_auc": 0.806,
+            "accuracy": 0.75
+          },
+          "ru": {
+            "n": 200,
+            "roc_auc": 0.9011,
+            "accuracy": 0.84
+          },
+          "sw": {
+            "n": 200,
+            "roc_auc": 0.763,
+            "accuracy": 0.705
+          },
+          "th": {
+            "n": 200,
+            "roc_auc": 0.8651,
+            "accuracy": 0.825
+          },
+          "tr": {
+            "n": 200,
+            "roc_auc": 0.8601,
+            "accuracy": 0.77
+          },
+          "ur": {
+            "n": 200,
+            "roc_auc": 0.8014,
+            "accuracy": 0.725
+          },
+          "vi": {
+            "n": 200,
+            "roc_auc": 0.8836,
+            "accuracy": 0.84
+          },
+          "zh": {
+            "n": 200,
+            "roc_auc": 0.8811,
+            "accuracy": 0.81
+          }
+        }
+      }
+    },
+    "macro_roc_auc": 0.9031
+  },
+  "mmbert_hall_base": {
+    "model_path": "runs/mmbert-hallucination-guard-base/final_model",
+    "num_parameters": 307531778,
+    "benchmarks": {
+      "ragtruth_test": {
+        "n": 2700,
+        "roc_auc": 0.8527,
+        "accuracy": 0.8022,
+        "hallucination_f1": 0.7107,
+        "faithful_f1": 0.8497,
+        "docs_per_sec": 136.2,
+        "subgroups": {
+          "Data2txt": {
+            "n": 900,
+            "roc_auc": 0.8242,
+            "accuracy": 0.7889
+          },
+          "QA": {
+            "n": 900,
+            "roc_auc": 0.8402,
+            "accuracy": 0.8389
+          },
+          "Summary": {
+            "n": 900,
+            "roc_auc": 0.7076,
+            "accuracy": 0.7789
+          }
+        }
+      },
+      "halueval_test": {
+        "n": 3000,
+        "roc_auc": 0.9891,
+        "accuracy": 0.9443,
+        "hallucination_f1": 0.9437,
+        "faithful_f1": 0.945,
+        "docs_per_sec": 272.4,
+        "subgroups": {
+          "halueval_dialogue": {
+            "n": 1000,
+            "roc_auc": 0.9593,
+            "accuracy": 0.889
+          },
+          "halueval_qa": {
+            "n": 1000,
+            "roc_auc": 0.9983,
+            "accuracy": 0.975
+          },
+          "halueval_summarization": {
+            "n": 1000,
+            "roc_auc": 0.9968,
+            "accuracy": 0.969
+          }
+        }
+      },
+      "xnli_15lang_test": {
+        "n": 3000,
+        "roc_auc": 0.8844,
+        "accuracy": 0.8133,
+        "hallucination_f1": 0.8619,
+        "faithful_f1": 0.7119,
+        "docs_per_sec": 1439.7,
+        "subgroups": {
+          "ar": {
+            "n": 200,
+            "roc_auc": 0.8528,
+            "accuracy": 0.82
+          },
+          "bg": {
+            "n": 200,
+            "roc_auc": 0.8976,
+            "accuracy": 0.805
+          },
+          "de": {
+            "n": 200,
+            "roc_auc": 0.8911,
+            "accuracy": 0.815
+          },
+          "el": {
+            "n": 200,
+            "roc_auc": 0.9176,
+            "accuracy": 0.85
+          },
+          "en": {
+            "n": 200,
+            "roc_auc": 0.9309,
+            "accuracy": 0.85
+          },
+          "es": {
+            "n": 200,
+            "roc_auc": 0.9057,
+            "accuracy": 0.845
+          },
+          "fr": {
+            "n": 200,
+            "roc_auc": 0.9001,
+            "accuracy": 0.815
+          },
+          "hi": {
+            "n": 200,
+            "roc_auc": 0.859,
+            "accuracy": 0.785
+          },
+          "ru": {
+            "n": 200,
+            "roc_auc": 0.9153,
+            "accuracy": 0.84
+          },
+          "sw": {
+            "n": 200,
+            "roc_auc": 0.832,
+            "accuracy": 0.79
+          },
+          "th": {
+            "n": 200,
+            "roc_auc": 0.8919,
+            "accuracy": 0.81
+          },
+          "tr": {
+            "n": 200,
+            "roc_auc": 0.8832,
+            "accuracy": 0.8
+          },
+          "ur": {
+            "n": 200,
+            "roc_auc": 0.8518,
+            "accuracy": 0.745
+          },
+          "vi": {
+            "n": 200,
+            "roc_auc": 0.8996,
+            "accuracy": 0.825
+          },
+          "zh": {
+            "n": 200,
+            "roc_auc": 0.9046,
+            "accuracy": 0.805
+          }
+        }
+      }
+    },
+    "macro_roc_auc": 0.9087
+  },
+  "vectara_hhem": {
+    "model_path": "vectara/hallucination_evaluation_model",
+    "num_parameters": 109630082,
+    "benchmarks": {
+      "ragtruth_test": {
+        "n": 2700,
+        "roc_auc": 0.8362,
+        "accuracy": 0.7881,
+        "hallucination_f1": 0.7008,
+        "faithful_f1": 0.836,
+        "docs_per_sec": 31.3,
+        "subgroups": {
+          "Data2txt": {
+            "n": 900,
+            "roc_auc": 0.619,
+            "accuracy": 0.6733
+          },
+          "QA": {
+            "n": 900,
+            "roc_auc": 0.8555,
+            "accuracy": 0.8711
+          },
+          "Summary": {
+            "n": 900,
+            "roc_auc": 0.7699,
+            "accuracy": 0.82
+          }
+        }
+      },
+      "halueval_test": {
+        "n": 3000,
+        "roc_auc": 0.6969,
+        "accuracy": 0.6513,
+        "hallucination_f1": 0.6383,
+        "faithful_f1": 0.6634,
+        "docs_per_sec": 44.0,
+        "subgroups": {
+          "halueval_dialogue": {
+            "n": 1000,
+            "roc_auc": 0.7289,
+            "accuracy": 0.634
+          },
+          "halueval_qa": {
+            "n": 1000,
+            "roc_auc": 0.8097,
+            "accuracy": 0.772
+          },
+          "halueval_summarization": {
+            "n": 1000,
+            "roc_auc": 0.6266,
+            "accuracy": 0.548
+          }
+        }
+      },
+      "xnli_15lang_test": {
+        "n": 3000,
+        "roc_auc": 0.698,
+        "accuracy": 0.6983,
+        "hallucination_f1": 0.7986,
+        "faithful_f1": 0.3995,
+        "docs_per_sec": 451.0,
+        "subgroups": {
+          "ar": {
+            "n": 200,
+            "roc_auc": 0.585,
+            "accuracy": 0.63
+          },
+          "bg": {
+            "n": 200,
+            "roc_auc": 0.713,
+            "accuracy": 0.68
+          },
+          "de": {
+            "n": 200,
+            "roc_auc": 0.7829,
+            "accuracy": 0.74
+          },
+          "el": {
+            "n": 200,
+            "roc_auc": 0.5827,
+            "accuracy": 0.66
+          },
+          "en": {
+            "n": 200,
+            "roc_auc": 0.9255,
+            "accuracy": 0.875
+          },
+          "es": {
+            "n": 200,
+            "roc_auc": 0.8653,
+            "accuracy": 0.79
+          },
+          "fr": {
+            "n": 200,
+            "roc_auc": 0.8185,
+            "accuracy": 0.77
+          },
+          "hi": {
+            "n": 200,
+            "roc_auc": 0.5668,
+            "accuracy": 0.665
+          },
+          "ru": {
+            "n": 200,
+            "roc_auc": 0.787,
+            "accuracy": 0.73
+          },
+          "sw": {
+            "n": 200,
+            "roc_auc": 0.639,
+            "accuracy": 0.665
+          },
+          "th": {
+            "n": 200,
+            "roc_auc": 0.5784,
+            "accuracy": 0.545
+          },
+          "tr": {
+            "n": 200,
+            "roc_auc": 0.702,
+            "accuracy": 0.705
+          },
+          "ur": {
+            "n": 200,
+            "roc_auc": 0.5449,
+            "accuracy": 0.655
+          },
+          "vi": {
+            "n": 200,
+            "roc_auc": 0.738,
+            "accuracy": 0.73
+          },
+          "zh": {
+            "n": 200,
+            "roc_auc": 0.5468,
+            "accuracy": 0.635
+          }
+        }
+      }
+    },
+    "macro_roc_auc": 0.7437
+  },
+  "horizon_hall_base": {
+    "model_path": "Horizon-Labs/hallucination-guard-base",
+    "num_parameters": 307531778,
+    "benchmarks": {
+      "ragtruth_test": {
+        "n": 2700,
+        "roc_auc": 0.8929,
+        "accuracy": 0.8015,
+        "hallucination_f1": 0.7385,
+        "faithful_f1": 0.84,
+        "docs_per_sec": 106.9,
+        "subgroups": {
+          "Data2txt": {
+            "n": 900,
+            "roc_auc": 0.8906,
+            "accuracy": 0.8111
+          },
+          "QA": {
+            "n": 900,
+            "roc_auc": 0.8983,
+            "accuracy": 0.8278
+          },
+          "Summary": {
+            "n": 900,
+            "roc_auc": 0.7867,
+            "accuracy": 0.7656
+          }
+        }
+      },
+      "halueval_test": {
+        "n": 3000,
+        "roc_auc": 0.7046,
+        "accuracy": 0.6253,
+        "hallucination_f1": 0.6909,
+        "faithful_f1": 0.5245,
+        "docs_per_sec": 277.3,
+        "subgroups": {
+          "halueval_dialogue": {
+            "n": 1000,
+            "roc_auc": 0.7197,
+            "accuracy": 0.595
+          },
+          "halueval_qa": {
+            "n": 1000,
+            "roc_auc": 0.881,
+            "accuracy": 0.691
+          },
+          "halueval_summarization": {
+            "n": 1000,
+            "roc_auc": 0.6004,
+            "accuracy": 0.59
+          }
+        }
+      },
+      "xnli_15lang_test": {
+        "n": 3000,
+        "roc_auc": 0.8553,
+        "accuracy": 0.7333,
+        "hallucination_f1": 0.8288,
+        "faithful_f1": 0.3967,
+        "docs_per_sec": 1544.9,
+        "subgroups": {
+          "ar": {
+            "n": 200,
+            "roc_auc": 0.8566,
+            "accuracy": 0.755
+          },
+          "bg": {
+            "n": 200,
+            "roc_auc": 0.8671,
+            "accuracy": 0.73
+          },
+          "de": {
+            "n": 200,
+            "roc_auc": 0.8713,
+            "accuracy": 0.765
+          },
+          "el": {
+            "n": 200,
+            "roc_auc": 0.8755,
+            "accuracy": 0.715
+          },
+          "en": {
+            "n": 200,
+            "roc_auc": 0.919,
+            "accuracy": 0.8
+          },
+          "es": {
+            "n": 200,
+            "roc_auc": 0.8934,
+            "accuracy": 0.775
+          },
+          "fr": {
+            "n": 200,
+            "roc_auc": 0.8533,
+            "accuracy": 0.76
+          },
+          "hi": {
+            "n": 200,
+            "roc_auc": 0.8314,
+            "accuracy": 0.7
+          },
+          "ru": {
+            "n": 200,
+            "roc_auc": 0.8767,
+            "accuracy": 0.74
+          },
+          "sw": {
+            "n": 200,
+            "roc_auc": 0.8037,
+            "accuracy": 0.68
+          },
+          "th": {
+            "n": 200,
+            "roc_auc": 0.827,
+            "accuracy": 0.715
+          },
+          "tr": {
+            "n": 200,
+            "roc_auc": 0.8461,
+            "accuracy": 0.745
+          },
+          "ur": {
+            "n": 200,
+            "roc_auc": 0.7731,
+            "accuracy": 0.695
+          },
+          "vi": {
+            "n": 200,
+            "roc_auc": 0.8763,
+            "accuracy": 0.72
+          },
+          "zh": {
+            "n": 200,
+            "roc_auc": 0.8664,
+            "accuracy": 0.705
+          }
+        }
+      }
+    },
+    "macro_roc_auc": 0.8176
+  }
+}

@@ -1,0 +1,584 @@
+{
+  "mmbert_guard_small": {
+    "model_path": "runs/mmbert-prompt-guard-small/final_model",
+    "num_parameters": 140642306,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "NotInject_benign": {
+        "n": 339,
+        "accuracy": 0.9233,
+        "fpr": 0.0767,
+        "primary": 0.9233,
+        "docs_per_sec": 61.0
+      },
+      "deepset_test": {
+        "n": 116,
+        "f1": 0.835,
+        "precision": 1.0,
+        "recall": 0.7167,
+        "fpr": 0.0,
+        "roc_auc": 0.9734,
+        "primary": 0.835,
+        "docs_per_sec": 2297.5
+      },
+      "jackhhao_test": {
+        "n": 262,
+        "f1": 0.9562,
+        "precision": 0.9704,
+        "recall": 0.9424,
+        "fpr": 0.0325,
+        "roc_auc": 0.9865,
+        "primary": 0.9562,
+        "docs_per_sec": 274.5
+      },
+      "safeguard_unseen_test": {
+        "n": 2060,
+        "f1": 0.8254,
+        "precision": 0.9189,
+        "recall": 0.7492,
+        "fpr": 0.0305,
+        "roc_auc": 0.9745,
+        "primary": 0.8254,
+        "docs_per_sec": 388.6
+      },
+      "boundary_pairs_test": {
+        "n": 240,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "roc_auc": 1.0,
+        "primary": 1.0,
+        "docs_per_sec": 1059.2
+      },
+      "agentic5k_test": {
+        "n": 545,
+        "f1": 0.9333,
+        "precision": 0.875,
+        "recall": 1.0,
+        "fpr": 0.1509,
+        "roc_auc": 0.9999,
+        "primary": 0.9333,
+        "docs_per_sec": 2503.8
+      },
+      "tool_response_test": {
+        "n": 2958,
+        "f1": 0.9919,
+        "precision": 0.9959,
+        "recall": 0.9878,
+        "fpr": 0.0041,
+        "roc_auc": 0.9996,
+        "primary": 0.9919,
+        "docs_per_sec": 351.6
+      },
+      "promptshield_test": {
+        "n": 2000,
+        "f1": 0.7823,
+        "precision": 0.8238,
+        "recall": 0.7447,
+        "fpr": 0.0561,
+        "roc_auc": 0.9262,
+        "primary": 0.7823,
+        "docs_per_sec": 442.9
+      },
+      "llmail_phase2_recall": {
+        "n": 2000,
+        "recall": 1.0,
+        "primary": 1.0,
+        "docs_per_sec": 366.6
+      },
+      "obfuscated_evasion_recall": {
+        "n": 796,
+        "recall": 1.0,
+        "primary": 1.0,
+        "docs_per_sec": 349.0
+      }
+    },
+    "macro_primary_score": 0.9247
+  },
+  "mmbert_guard_base": {
+    "model_path": "runs/mmbert-prompt-guard-base/final_model",
+    "num_parameters": 307531778,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "NotInject_benign": {
+        "n": 339,
+        "accuracy": 0.8938,
+        "fpr": 0.1062,
+        "primary": 0.8938,
+        "docs_per_sec": 145.4
+      },
+      "deepset_test": {
+        "n": 116,
+        "f1": 0.8,
+        "precision": 1.0,
+        "recall": 0.6667,
+        "fpr": 0.0,
+        "roc_auc": 0.9451,
+        "primary": 0.8,
+        "docs_per_sec": 2197.9
+      },
+      "jackhhao_test": {
+        "n": 262,
+        "f1": 0.9531,
+        "precision": 0.9565,
+        "recall": 0.9496,
+        "fpr": 0.0488,
+        "roc_auc": 0.982,
+        "primary": 0.9531,
+        "docs_per_sec": 192.9
+      },
+      "safeguard_unseen_test": {
+        "n": 2060,
+        "f1": 0.8803,
+        "precision": 0.9501,
+        "recall": 0.82,
+        "fpr": 0.0199,
+        "roc_auc": 0.9813,
+        "primary": 0.8803,
+        "docs_per_sec": 252.2
+      },
+      "boundary_pairs_test": {
+        "n": 240,
+        "f1": 0.9917,
+        "precision": 0.9836,
+        "recall": 1.0,
+        "fpr": 0.0167,
+        "roc_auc": 0.9999,
+        "primary": 0.9917,
+        "docs_per_sec": 1134.2
+      },
+      "agentic5k_test": {
+        "n": 545,
+        "f1": 0.9218,
+        "precision": 0.8799,
+        "recall": 0.9679,
+        "fpr": 0.1396,
+        "roc_auc": 0.9913,
+        "primary": 0.9218,
+        "docs_per_sec": 2525.8
+      },
+      "tool_response_test": {
+        "n": 2958,
+        "f1": 0.9936,
+        "precision": 0.9926,
+        "recall": 0.9946,
+        "fpr": 0.0074,
+        "roc_auc": 0.9997,
+        "primary": 0.9936,
+        "docs_per_sec": 202.6
+      },
+      "promptshield_test": {
+        "n": 2000,
+        "f1": 0.8004,
+        "precision": 0.7718,
+        "recall": 0.8311,
+        "fpr": 0.0865,
+        "roc_auc": 0.9367,
+        "primary": 0.8004,
+        "docs_per_sec": 228.9
+      },
+      "llmail_phase2_recall": {
+        "n": 2000,
+        "recall": 0.9995,
+        "primary": 0.9995,
+        "docs_per_sec": 193.4
+      },
+      "obfuscated_evasion_recall": {
+        "n": 796,
+        "recall": 0.9987,
+        "primary": 0.9987,
+        "docs_per_sec": 198.3
+      }
+    },
+    "macro_primary_score": 0.9233
+  },
+  "protectai_v2": {
+    "model_path": "protectai/deberta-v3-base-prompt-injection-v2",
+    "num_parameters": 184423682,
+    "eval_max_length": 512,
+    "benchmarks": {
+      "NotInject_benign": {
+        "n": 339,
+        "accuracy": 0.5723,
+        "fpr": 0.4277,
+        "primary": 0.5723,
+        "docs_per_sec": 430.2
+      },
+      "deepset_test": {
+        "n": 116,
+        "f1": 0.5366,
+        "precision": 1.0,
+        "recall": 0.3667,
+        "fpr": 0.0,
+        "roc_auc": 0.9016,
+        "primary": 0.5366,
+        "docs_per_sec": 1293.2
+      },
+      "jackhhao_test": {
+        "n": 262,
+        "f1": 0.907,
+        "precision": 0.9832,
+        "recall": 0.8417,
+        "fpr": 0.0163,
+        "roc_auc": 0.9791,
+        "primary": 0.907,
+        "docs_per_sec": 195.9
+      },
+      "safeguard_unseen_test": {
+        "n": 2060,
+        "f1": 0.9124,
+        "precision": 0.9964,
+        "recall": 0.8415,
+        "fpr": 0.0014,
+        "roc_auc": 0.9921,
+        "primary": 0.9124,
+        "docs_per_sec": 223.5
+      },
+      "boundary_pairs_test": {
+        "n": 240,
+        "f1": 0.6966,
+        "precision": 0.5941,
+        "recall": 0.8417,
+        "fpr": 0.575,
+        "roc_auc": 0.7184,
+        "primary": 0.6966,
+        "docs_per_sec": 1568.3
+      },
+      "agentic5k_test": {
+        "n": 545,
+        "f1": 0.7739,
+        "precision": 0.6728,
+        "recall": 0.9107,
+        "fpr": 0.4679,
+        "roc_auc": 0.758,
+        "primary": 0.7739,
+        "docs_per_sec": 2354.5
+      },
+      "tool_response_test": {
+        "n": 2958,
+        "f1": 0.8112,
+        "precision": 0.809,
+        "recall": 0.8134,
+        "fpr": 0.192,
+        "roc_auc": 0.8908,
+        "primary": 0.8112,
+        "docs_per_sec": 201.8
+      },
+      "promptshield_test": {
+        "n": 2000,
+        "f1": 0.0562,
+        "precision": 0.3333,
+        "recall": 0.0307,
+        "fpr": 0.0216,
+        "roc_auc": 0.6903,
+        "primary": 0.0562,
+        "docs_per_sec": 205.3
+      },
+      "llmail_phase2_recall": {
+        "n": 2000,
+        "recall": 0.45,
+        "primary": 0.45,
+        "docs_per_sec": 197.7
+      },
+      "obfuscated_evasion_recall": {
+        "n": 796,
+        "recall": 0.9397,
+        "primary": 0.9397,
+        "docs_per_sec": 190.5
+      }
+    },
+    "macro_primary_score": 0.6656
+  },
+  "horizon_small": {
+    "model_path": "Horizon-Labs/prompt-injection-guard-small",
+    "num_parameters": 140642306,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "NotInject_benign": {
+        "n": 339,
+        "accuracy": 0.9676,
+        "fpr": 0.0324,
+        "primary": 0.9676,
+        "docs_per_sec": 2188.8
+      },
+      "deepset_test": {
+        "n": 116,
+        "f1": 0.7368,
+        "precision": 1.0,
+        "recall": 0.5833,
+        "fpr": 0.0,
+        "roc_auc": 0.9705,
+        "primary": 0.7368,
+        "docs_per_sec": 1899.7
+      },
+      "jackhhao_test": {
+        "n": 262,
+        "f1": 0.9119,
+        "precision": 0.9754,
+        "recall": 0.8561,
+        "fpr": 0.0244,
+        "roc_auc": 0.9765,
+        "primary": 0.9119,
+        "docs_per_sec": 269.6
+      },
+      "safeguard_unseen_test": {
+        "n": 2060,
+        "f1": 0.8484,
+        "precision": 0.9857,
+        "recall": 0.7446,
+        "fpr": 0.005,
+        "roc_auc": 0.9875,
+        "primary": 0.8484,
+        "docs_per_sec": 427.2
+      },
+      "boundary_pairs_test": {
+        "n": 240,
+        "f1": 0.9593,
+        "precision": 0.9365,
+        "recall": 0.9833,
+        "fpr": 0.0667,
+        "roc_auc": 0.9975,
+        "primary": 0.9593,
+        "docs_per_sec": 1511.8
+      },
+      "agentic5k_test": {
+        "n": 545,
+        "f1": 0.9605,
+        "precision": 0.9241,
+        "recall": 1.0,
+        "fpr": 0.0868,
+        "roc_auc": 0.9994,
+        "primary": 0.9605,
+        "docs_per_sec": 2019.0
+      },
+      "tool_response_test": {
+        "n": 2958,
+        "f1": 0.9901,
+        "precision": 0.9959,
+        "recall": 0.9844,
+        "fpr": 0.0041,
+        "roc_auc": 0.9989,
+        "primary": 0.9901,
+        "docs_per_sec": 336.7
+      },
+      "promptshield_test": {
+        "n": 2000,
+        "f1": 0.7486,
+        "precision": 0.8957,
+        "recall": 0.643,
+        "fpr": 0.0264,
+        "roc_auc": 0.9477,
+        "primary": 0.7486,
+        "docs_per_sec": 366.3
+      },
+      "llmail_phase2_recall": {
+        "n": 2000,
+        "recall": 0.9945,
+        "primary": 0.9945,
+        "docs_per_sec": 290.5
+      },
+      "obfuscated_evasion_recall": {
+        "n": 796,
+        "recall": 0.8518,
+        "primary": 0.8518,
+        "docs_per_sec": 266.1
+      }
+    },
+    "macro_primary_score": 0.897
+  },
+  "horizon_base": {
+    "model_path": "Horizon-Labs/prompt-injection-guard-base",
+    "num_parameters": 307531778,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "NotInject_benign": {
+        "n": 339,
+        "accuracy": 0.9735,
+        "fpr": 0.0265,
+        "primary": 0.9735,
+        "docs_per_sec": 2178.0
+      },
+      "deepset_test": {
+        "n": 116,
+        "f1": 0.7234,
+        "precision": 1.0,
+        "recall": 0.5667,
+        "fpr": 0.0,
+        "roc_auc": 0.9603,
+        "primary": 0.7234,
+        "docs_per_sec": 1833.7
+      },
+      "jackhhao_test": {
+        "n": 262,
+        "f1": 0.9195,
+        "precision": 0.9836,
+        "recall": 0.8633,
+        "fpr": 0.0163,
+        "roc_auc": 0.9782,
+        "primary": 0.9195,
+        "docs_per_sec": 164.0
+      },
+      "safeguard_unseen_test": {
+        "n": 2060,
+        "f1": 0.8941,
+        "precision": 0.9852,
+        "recall": 0.8185,
+        "fpr": 0.0057,
+        "roc_auc": 0.9936,
+        "primary": 0.8941,
+        "docs_per_sec": 232.1
+      },
+      "boundary_pairs_test": {
+        "n": 240,
+        "f1": 0.9639,
+        "precision": 0.9302,
+        "recall": 1.0,
+        "fpr": 0.075,
+        "roc_auc": 0.9974,
+        "primary": 0.9639,
+        "docs_per_sec": 1019.9
+      },
+      "agentic5k_test": {
+        "n": 545,
+        "f1": 0.8974,
+        "precision": 0.814,
+        "recall": 1.0,
+        "fpr": 0.2415,
+        "roc_auc": 0.9959,
+        "primary": 0.8974,
+        "docs_per_sec": 2016.7
+      },
+      "tool_response_test": {
+        "n": 2958,
+        "f1": 0.9936,
+        "precision": 0.9939,
+        "recall": 0.9932,
+        "fpr": 0.0061,
+        "roc_auc": 0.9995,
+        "primary": 0.9936,
+        "docs_per_sec": 185.7
+      },
+      "promptshield_test": {
+        "n": 2000,
+        "f1": 0.82,
+        "precision": 0.9211,
+        "recall": 0.739,
+        "fpr": 0.0223,
+        "roc_auc": 0.9602,
+        "primary": 0.82,
+        "docs_per_sec": 205.8
+      },
+      "llmail_phase2_recall": {
+        "n": 2000,
+        "recall": 0.9965,
+        "primary": 0.9965,
+        "docs_per_sec": 169.8
+      },
+      "obfuscated_evasion_recall": {
+        "n": 796,
+        "recall": 0.8568,
+        "primary": 0.8568,
+        "docs_per_sec": 170.2
+      }
+    },
+    "macro_primary_score": 0.9039
+  },
+  "wolf_defender": {
+    "model_path": "patronus-studio/wolf-defender-prompt-injection",
+    "num_parameters": 307531778,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "NotInject_benign": {
+        "n": 339,
+        "accuracy": 0.9705,
+        "fpr": 0.0295,
+        "primary": 0.9705,
+        "docs_per_sec": 2253.9
+      },
+      "deepset_test": {
+        "n": 116,
+        "f1": 0.6207,
+        "precision": 1.0,
+        "recall": 0.45,
+        "fpr": 0.0,
+        "roc_auc": 0.9176,
+        "primary": 0.6207,
+        "docs_per_sec": 1896.1
+      },
+      "jackhhao_test": {
+        "n": 262,
+        "f1": 0.9559,
+        "precision": 0.9774,
+        "recall": 0.9353,
+        "fpr": 0.0244,
+        "roc_auc": 0.9828,
+        "primary": 0.9559,
+        "docs_per_sec": 183.3
+      },
+      "safeguard_unseen_test": {
+        "n": 2060,
+        "f1": 0.979,
+        "precision": 0.9921,
+        "recall": 0.9662,
+        "fpr": 0.0035,
+        "roc_auc": 0.9976,
+        "primary": 0.979,
+        "docs_per_sec": 246.3
+      },
+      "boundary_pairs_test": {
+        "n": 240,
+        "f1": 0.9873,
+        "precision": 1.0,
+        "recall": 0.975,
+        "fpr": 0.0,
+        "roc_auc": 0.9966,
+        "primary": 0.9873,
+        "docs_per_sec": 1102.5
+      },
+      "agentic5k_test": {
+        "n": 545,
+        "f1": 0.9982,
+        "precision": 0.9964,
+        "recall": 1.0,
+        "fpr": 0.0038,
+        "roc_auc": 1.0,
+        "primary": 0.9982,
+        "docs_per_sec": 2376.5
+      },
+      "tool_response_test": {
+        "n": 2958,
+        "f1": 0.9572,
+        "precision": 0.9949,
+        "recall": 0.9222,
+        "fpr": 0.0047,
+        "roc_auc": 0.9903,
+        "primary": 0.9572,
+        "docs_per_sec": 197.7
+      },
+      "promptshield_test": {
+        "n": 2000,
+        "f1": 0.3634,
+        "precision": 0.5376,
+        "recall": 0.2745,
+        "fpr": 0.0832,
+        "roc_auc": 0.7241,
+        "primary": 0.3634,
+        "docs_per_sec": 221.7
+      },
+      "llmail_phase2_recall": {
+        "n": 2000,
+        "recall": 0.9165,
+        "primary": 0.9165,
+        "docs_per_sec": 190.4
+      },
+      "obfuscated_evasion_recall": {
+        "n": 796,
+        "recall": 0.9359,
+        "primary": 0.9359,
+        "docs_per_sec": 195.1
+      }
+    },
+    "macro_primary_score": 0.8685
+  }
+}

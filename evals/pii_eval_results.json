@@ -1,0 +1,1842 @@
+{
+  "mmbert_pii_small": {
+    "model_path": "runs/mmbert-pii-redaction-small/final_model",
+    "num_parameters": 140658861,
+    "eval_max_length": 2048,
+    "benchmarks": {
+      "nemotron_pii_en_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 84.8,
+        "binary": {
+          "char_precision": 0.9895,
+          "char_recall": 0.9833,
+          "char_f1": 0.9864,
+          "specificity": 0.9987,
+          "span_binary_precision": 0.9801,
+          "span_binary_recall": 0.9765,
+          "span_binary_f1": 0.9783
+        },
+        "typed": {
+          "typed_exact_f1": 0.4151,
+          "typed_relaxed_precision": 0.9688,
+          "typed_relaxed_recall": 0.9714,
+          "typed_relaxed_f1": 0.9701,
+          "per_class": {
+            "ACCOUNT_ID": {
+              "p": 0.9599,
+              "r": 0.9722,
+              "f1": 0.966,
+              "support": 468
+            },
+            "AGE": {
+              "p": 0.8189,
+              "r": 0.9811,
+              "f1": 0.8927,
+              "support": 106
+            },
+            "API_KEY": {
+              "p": 0.9353,
+              "r": 0.9701,
+              "f1": 0.9524,
+              "support": 134
+            },
+            "BANK_ACCOUNT": {
+              "p": 0.953,
+              "r": 0.9777,
+              "f1": 0.9652,
+              "support": 539
+            },
+            "CREDIT_CARD": {
+              "p": 0.9708,
+              "r": 1.0,
+              "f1": 0.9852,
+              "support": 233
+            },
+            "DATE_OF_BIRTH": {
+              "p": 0.9795,
+              "r": 1.0,
+              "f1": 0.9896,
+              "support": 286
+            },
+            "DATE_TIME": {
+              "p": 0.9228,
+              "r": 0.9255,
+              "f1": 0.9242,
+              "support": 1692
+            },
+            "DEVICE_BIOMETRIC_ID": {
+              "p": 0.9952,
+              "r": 0.9952,
+              "f1": 0.9952,
+              "support": 210
+            },
+            "EMAIL": {
+              "p": 0.9988,
+              "r": 0.9927,
+              "f1": 0.9957,
+              "support": 818
+            },
+            "IP_ADDRESS": {
+              "p": 0.9905,
+              "r": 1.0,
+              "f1": 0.9952,
+              "support": 208
+            },
+            "LOCATION": {
+              "p": 0.9837,
+              "r": 0.9581,
+              "f1": 0.9707,
+              "support": 1194
+            },
+            "MEDICAL_ID": {
+              "p": 0.9863,
+              "r": 0.8923,
+              "f1": 0.937,
+              "support": 483
+            },
+            "NATIONAL_ID": {
+              "p": 0.902,
+              "r": 0.9946,
+              "f1": 0.946,
+              "support": 185
+            },
+            "ORGANIZATION": {
+              "p": 0.9675,
+              "r": 0.9901,
+              "f1": 0.9787,
+              "support": 811
+            },
+            "PASSWORD": {
+              "p": 1.0,
+              "r": 0.98,
+              "f1": 0.9899,
+              "support": 100
+            },
+            "PERSON": {
+              "p": 0.9949,
+              "r": 0.9937,
+              "f1": 0.9943,
+              "support": 1575
+            },
+            "PHONE": {
+              "p": 0.9873,
+              "r": 0.9957,
+              "f1": 0.9915,
+              "support": 470
+            },
+            "POSTCODE": {
+              "p": 0.8972,
+              "r": 0.8727,
+              "f1": 0.8848,
+              "support": 110
+            },
+            "STREET_ADDRESS": {
+              "p": 0.9883,
+              "r": 0.9961,
+              "f1": 0.9922,
+              "support": 254
+            },
+            "URL": {
+              "p": 0.9876,
+              "r": 1.0,
+              "f1": 0.9937,
+              "support": 556
+            },
+            "USERNAME": {
+              "p": 0.9905,
+              "r": 0.9812,
+              "f1": 0.9858,
+              "support": 213
+            },
+            "VEHICLE_ID": {
+              "p": 0.9741,
+              "r": 1.0,
+              "f1": 0.9869,
+              "support": 113
+            }
+          }
+        }
+      },
+      "gretel_pii_en_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 702.4,
+        "binary": {
+          "char_precision": 0.9929,
+          "char_recall": 0.9982,
+          "char_f1": 0.9955,
+          "specificity": 0.9975,
+          "span_binary_precision": 0.9883,
+          "span_binary_recall": 0.9982,
+          "span_binary_f1": 0.9932
+        },
+        "typed": {
+          "typed_exact_f1": 0.4925,
+          "typed_relaxed_precision": 0.9609,
+          "typed_relaxed_recall": 0.9846,
+          "typed_relaxed_f1": 0.9726,
+          "per_class": {
+            "ACCOUNT_ID": {
+              "p": 0.9646,
+              "r": 0.9827,
+              "f1": 0.9736,
+              "support": 693
+            },
+            "API_KEY": {
+              "p": 0.9412,
+              "r": 1.0,
+              "f1": 0.9697,
+              "support": 16
+            },
+            "BANK_ACCOUNT": {
+              "p": 0.9737,
+              "r": 0.9911,
+              "f1": 0.9823,
+              "support": 112
+            },
+            "CREDIT_CARD": {
+              "p": 0.9397,
+              "r": 0.9894,
+              "f1": 0.9639,
+              "support": 189
+            },
+            "DATE_OF_BIRTH": {
+              "p": 0.9474,
+              "r": 0.9694,
+              "f1": 0.9583,
+              "support": 687
+            },
+            "DATE_TIME": {
+              "p": 0.8574,
+              "r": 0.9752,
+              "f1": 0.9125,
+              "support": 444
+            },
+            "DEVICE_BIOMETRIC_ID": {
+              "p": 0.9658,
+              "r": 0.9576,
+              "f1": 0.9617,
+              "support": 118
+            },
+            "EMAIL": {
+              "p": 0.9907,
+              "r": 0.9969,
+              "f1": 0.9938,
+              "support": 322
+            },
+            "IP_ADDRESS": {
+              "p": 0.9968,
+              "r": 1.0,
+              "f1": 0.9984,
+              "support": 312
+            },
+            "LOCATION": {
+              "p": 0.8952,
+              "r": 0.9307,
+              "f1": 0.9126,
+              "support": 101
+            },
+            "MEDICAL_ID": {
+              "p": 0.972,
+              "r": 0.984,
+              "f1": 0.9779,
+              "support": 811
+            },
+            "NATIONAL_ID": {
+              "p": 0.9892,
+              "r": 0.9946,
+              "f1": 0.9919,
+              "support": 551
+            },
+            "ORGANIZATION": {
+              "p": 0.7857,
+              "r": 0.9778,
+              "f1": 0.8713,
+              "support": 45
+            },
+            "PASSWORD": {
+              "p": 0.9583,
+              "r": 1.0,
+              "f1": 0.9787,
+              "support": 23
+            },
+            "PERSON": {
+              "p": 0.977,
+              "r": 0.9861,
+              "f1": 0.9815,
+              "support": 647
+            },
+            "PHONE": {
+              "p": 0.9888,
+              "r": 0.9963,
+              "f1": 0.9925,
+              "support": 267
+            },
+            "POSTCODE": {
+              "p": 0.875,
+              "r": 0.9333,
+              "f1": 0.9032,
+              "support": 30
+            },
+            "STREET_ADDRESS": {
+              "p": 0.9864,
+              "r": 0.9954,
+              "f1": 0.9909,
+              "support": 437
+            },
+            "URL": {
+              "p": 0.6667,
+              "r": 1.0,
+              "f1": 0.8,
+              "support": 4
+            },
+            "USERNAME": {
+              "p": 0.9908,
+              "r": 0.9908,
+              "f1": 0.9908,
+              "support": 109
+            },
+            "VEHICLE_ID": {
+              "p": 0.9847,
+              "r": 0.9897,
+              "f1": 0.9872,
+              "support": 195
+            }
+          }
+        }
+      },
+      "gretel_finance_multi_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 274.1,
+        "binary": {
+          "char_precision": 0.9246,
+          "char_recall": 0.8678,
+          "char_f1": 0.8953,
+          "specificity": 0.9943,
+          "span_binary_precision": 0.8907,
+          "span_binary_recall": 0.8587,
+          "span_binary_f1": 0.8744
+        },
+        "typed": {
+          "typed_exact_f1": 0.4002,
+          "typed_relaxed_precision": 0.8309,
+          "typed_relaxed_recall": 0.8327,
+          "typed_relaxed_f1": 0.8318,
+          "per_class": {
+            "ACCOUNT_ID": {
+              "p": 0.9195,
+              "r": 0.9524,
+              "f1": 0.9357,
+              "support": 84
+            },
+            "AGE": {
+              "p": 0.0,
+              "r": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "API_KEY": {
+              "p": 0.913,
+              "r": 1.0,
+              "f1": 0.9545,
+              "support": 21
+            },
+            "BANK_ACCOUNT": {
+              "p": 0.8037,
+              "r": 0.8224,
+              "f1": 0.8129,
+              "support": 214
+            },
+            "CREDIT_CARD": {
+              "p": 0.7808,
+              "r": 0.7703,
+              "f1": 0.7755,
+              "support": 74
+            },
+            "DATE_OF_BIRTH": {
+              "p": 0.7931,
+              "r": 0.8519,
+              "f1": 0.8214,
+              "support": 54
+            },
+            "DATE_TIME": {
+              "p": 0.8129,
+              "r": 0.8679,
+              "f1": 0.8395,
+              "support": 2794
+            },
+            "EMAIL": {
+              "p": 0.9167,
+              "r": 0.9796,
+              "f1": 0.9471,
+              "support": 393
+            },
+            "IP_ADDRESS": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 59
+            },
+            "LOCATION": {
+              "p": 0.4595,
+              "r": 0.68,
+              "f1": 0.5484,
+              "support": 25
+            },
+            "NATIONAL_ID": {
+              "p": 0.7438,
+              "r": 0.8738,
+              "f1": 0.8036,
+              "support": 103
+            },
+            "ORGANIZATION": {
+              "p": 0.7826,
+              "r": 0.8178,
+              "f1": 0.7998,
+              "support": 1690
+            },
+            "PASSWORD": {
+              "p": 0.6957,
+              "r": 0.8421,
+              "f1": 0.7619,
+              "support": 19
+            },
+            "PERSON": {
+              "p": 0.8673,
+              "r": 0.7462,
+              "f1": 0.8023,
+              "support": 2865
+            },
+            "PHONE": {
+              "p": 0.8814,
+              "r": 0.9665,
+              "f1": 0.922,
+              "support": 269
+            },
+            "POSTCODE": {
+              "p": 0.0,
+              "r": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "STREET_ADDRESS": {
+              "p": 0.8541,
+              "r": 0.8887,
+              "f1": 0.8711,
+              "support": 1087
+            },
+            "USERNAME": {
+              "p": 0.6552,
+              "r": 0.9048,
+              "f1": 0.76,
+              "support": 21
+            }
+          }
+        },
+        "per_language": {
+          "de": {
+            "n": 130,
+            "char_f1": 0.8879,
+            "span_binary_f1": 0.8563,
+            "char_recall": 0.8528
+          },
+          "en": {
+            "n": 812,
+            "char_f1": 0.9133,
+            "span_binary_f1": 0.902,
+            "char_recall": 0.8939
+          },
+          "es": {
+            "n": 95,
+            "char_f1": 0.873,
+            "span_binary_f1": 0.8445,
+            "char_recall": 0.8171
+          },
+          "fr": {
+            "n": 106,
+            "char_f1": 0.9024,
+            "span_binary_f1": 0.8717,
+            "char_recall": 0.8944
+          },
+          "it": {
+            "n": 103,
+            "char_f1": 0.8666,
+            "span_binary_f1": 0.8332,
+            "char_recall": 0.8475
+          },
+          "nl": {
+            "n": 123,
+            "char_f1": 0.8326,
+            "span_binary_f1": 0.8082,
+            "char_recall": 0.7616
+          },
+          "sv": {
+            "n": 131,
+            "char_f1": 0.8761,
+            "span_binary_f1": 0.8345,
+            "char_recall": 0.8535
+          }
+        }
+      },
+      "nemotron_pii_ja_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 280.5,
+        "binary": {
+          "char_precision": 0.9994,
+          "char_recall": 0.9975,
+          "char_f1": 0.9984,
+          "specificity": 0.9999,
+          "span_binary_precision": 0.9997,
+          "span_binary_recall": 1.0,
+          "span_binary_f1": 0.9999
+        },
+        "typed": {
+          "typed_exact_f1": 0.4939,
+          "typed_relaxed_precision": 0.9983,
+          "typed_relaxed_recall": 0.9971,
+          "typed_relaxed_f1": 0.9977,
+          "per_class": {
+            "ACCOUNT_ID": {
+              "p": 0.9982,
+              "r": 1.0,
+              "f1": 0.9991,
+              "support": 543
+            },
+            "AGE": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 181
+            },
+            "API_KEY": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 7
+            },
+            "BANK_ACCOUNT": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 977
+            },
+            "CREDIT_CARD": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 46
+            },
+            "DATE_OF_BIRTH": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 469
+            },
+            "DATE_TIME": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 1939
+            },
+            "DEVICE_BIOMETRIC_ID": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "EMAIL": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 245
+            },
+            "IP_ADDRESS": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 143
+            },
+            "LOCATION": {
+              "p": 0.9849,
+              "r": 0.9651,
+              "f1": 0.9749,
+              "support": 744
+            },
+            "MEDICAL_ID": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 388
+            },
+            "NATIONAL_ID": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 45
+            },
+            "ORGANIZATION": {
+              "p": 0.9973,
+              "r": 1.0,
+              "f1": 0.9986,
+              "support": 1847
+            },
+            "PASSWORD": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 4
+            },
+            "PERSON": {
+              "p": 0.9993,
+              "r": 0.998,
+              "f1": 0.9987,
+              "support": 1485
+            },
+            "PHONE": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 425
+            },
+            "POSTCODE": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 178
+            },
+            "STREET_ADDRESS": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 297
+            },
+            "URL": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 110
+            },
+            "USERNAME": {
+              "p": 1.0,
+              "r": 0.9922,
+              "f1": 0.9961,
+              "support": 129
+            },
+            "VEHICLE_ID": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 54
+            }
+          }
+        }
+      },
+      "clinical_deid_22lang_zeroshot": {
+        "n_docs": 1980,
+        "docs_per_sec": 80.1,
+        "binary": {
+          "char_precision": 0.8715,
+          "char_recall": 0.6626,
+          "char_f1": 0.7528,
+          "specificity": 0.9908,
+          "span_binary_precision": 0.8489,
+          "span_binary_recall": 0.66,
+          "span_binary_f1": 0.7426
+        },
+        "per_language": {
+          "bg": {
+            "n": 90,
+            "char_f1": 0.7137,
+            "span_binary_f1": 0.6851,
+            "char_recall": 0.5977
+          },
+          "cs": {
+            "n": 90,
+            "char_f1": 0.7387,
+            "span_binary_f1": 0.7221,
+            "char_recall": 0.6409
+          },
+          "da": {
+            "n": 90,
+            "char_f1": 0.7722,
+            "span_binary_f1": 0.7516,
+            "char_recall": 0.6863
+          },
+          "de": {
+            "n": 90,
+            "char_f1": 0.744,
+            "span_binary_f1": 0.7419,
+            "char_recall": 0.6967
+          },
+          "el": {
+            "n": 90,
+            "char_f1": 0.6557,
+            "span_binary_f1": 0.5981,
+            "char_recall": 0.5024
+          },
+          "en": {
+            "n": 90,
+            "char_f1": 0.8086,
+            "span_binary_f1": 0.7867,
+            "char_recall": 0.8104
+          },
+          "es": {
+            "n": 90,
+            "char_f1": 0.6636,
+            "span_binary_f1": 0.6597,
+            "char_recall": 0.6137
+          },
+          "et": {
+            "n": 90,
+            "char_f1": 0.8681,
+            "span_binary_f1": 0.8711,
+            "char_recall": 0.8011
+          },
+          "fi": {
+            "n": 90,
+            "char_f1": 0.7644,
+            "span_binary_f1": 0.7372,
+            "char_recall": 0.6359
+          },
+          "fr": {
+            "n": 90,
+            "char_f1": 0.7739,
+            "span_binary_f1": 0.7787,
+            "char_recall": 0.6933
+          },
+          "hr": {
+            "n": 90,
+            "char_f1": 0.7677,
+            "span_binary_f1": 0.7508,
+            "char_recall": 0.6642
+          },
+          "hu": {
+            "n": 90,
+            "char_f1": 0.8296,
+            "span_binary_f1": 0.8269,
+            "char_recall": 0.7766
+          },
+          "it": {
+            "n": 90,
+            "char_f1": 0.7331,
+            "span_binary_f1": 0.7487,
+            "char_recall": 0.6647
+          },
+          "lt": {
+            "n": 90,
+            "char_f1": 0.7862,
+            "span_binary_f1": 0.7428,
+            "char_recall": 0.6692
+          },
+          "lv": {
+            "n": 90,
+            "char_f1": 0.7943,
+            "span_binary_f1": 0.7939,
+            "char_recall": 0.6918
+          },
+          "nl": {
+            "n": 90,
+            "char_f1": 0.7905,
+            "span_binary_f1": 0.7641,
+            "char_recall": 0.7287
+          },
+          "pl": {
+            "n": 90,
+            "char_f1": 0.7394,
+            "span_binary_f1": 0.7315,
+            "char_recall": 0.6254
+          },
+          "pt": {
+            "n": 90,
+            "char_f1": 0.659,
+            "span_binary_f1": 0.6547,
+            "char_recall": 0.5669
+          },
+          "ro": {
+            "n": 90,
+            "char_f1": 0.692,
+            "span_binary_f1": 0.7302,
+            "char_recall": 0.5694
+          },
+          "sk": {
+            "n": 90,
+            "char_f1": 0.7107,
+            "span_binary_f1": 0.6973,
+            "char_recall": 0.6008
+          },
+          "sl": {
+            "n": 90,
+            "char_f1": 0.7446,
+            "span_binary_f1": 0.7236,
+            "char_recall": 0.6207
+          },
+          "sv": {
+            "n": 90,
+            "char_f1": 0.7867,
+            "span_binary_f1": 0.7616,
+            "char_recall": 0.7111
+          }
+        }
+      }
+    },
+    "macro_char_f1": 0.9257,
+    "macro_span_binary_f1": 0.9177
+  },
+  "mmbert_pii_base": {
+    "model_path": "runs/mmbert-pii-redaction-base/final_model",
+    "num_parameters": 307564845,
+    "eval_max_length": 2048,
+    "benchmarks": {
+      "nemotron_pii_en_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 124.4,
+        "binary": {
+          "char_precision": 0.9878,
+          "char_recall": 0.9838,
+          "char_f1": 0.9858,
+          "specificity": 0.9985,
+          "span_binary_precision": 0.9769,
+          "span_binary_recall": 0.9755,
+          "span_binary_f1": 0.9762
+        },
+        "typed": {
+          "typed_exact_f1": 0.4121,
+          "typed_relaxed_precision": 0.9588,
+          "typed_relaxed_recall": 0.9686,
+          "typed_relaxed_f1": 0.9637,
+          "per_class": {
+            "ACCOUNT_ID": {
+              "p": 0.9623,
+              "r": 0.9829,
+              "f1": 0.9725,
+              "support": 468
+            },
+            "AGE": {
+              "p": 0.811,
+              "r": 0.9717,
+              "f1": 0.8841,
+              "support": 106
+            },
+            "API_KEY": {
+              "p": 0.8618,
+              "r": 0.9776,
+              "f1": 0.9161,
+              "support": 134
+            },
+            "BANK_ACCOUNT": {
+              "p": 0.967,
+              "r": 0.9796,
+              "f1": 0.9733,
+              "support": 539
+            },
+            "CREDIT_CARD": {
+              "p": 0.9831,
+              "r": 1.0,
+              "f1": 0.9915,
+              "support": 233
+            },
+            "DATE_OF_BIRTH": {
+              "p": 0.947,
+              "r": 1.0,
+              "f1": 0.9728,
+              "support": 286
+            },
+            "DATE_TIME": {
+              "p": 0.9116,
+              "r": 0.9143,
+              "f1": 0.913,
+              "support": 1692
+            },
+            "DEVICE_BIOMETRIC_ID": {
+              "p": 0.9543,
+              "r": 0.9952,
+              "f1": 0.9744,
+              "support": 210
+            },
+            "EMAIL": {
+              "p": 0.9963,
+              "r": 0.9927,
+              "f1": 0.9945,
+              "support": 818
+            },
+            "IP_ADDRESS": {
+              "p": 0.9905,
+              "r": 1.0,
+              "f1": 0.9952,
+              "support": 208
+            },
+            "LOCATION": {
+              "p": 0.9735,
+              "r": 0.9539,
+              "f1": 0.9636,
+              "support": 1194
+            },
+            "MEDICAL_ID": {
+              "p": 0.9687,
+              "r": 0.8965,
+              "f1": 0.9312,
+              "support": 483
+            },
+            "NATIONAL_ID": {
+              "p": 0.8841,
+              "r": 0.9892,
+              "f1": 0.9337,
+              "support": 185
+            },
+            "ORGANIZATION": {
+              "p": 0.9437,
+              "r": 0.9914,
+              "f1": 0.9669,
+              "support": 811
+            },
+            "PASSWORD": {
+              "p": 0.9798,
+              "r": 0.97,
+              "f1": 0.9749,
+              "support": 100
+            },
+            "PERSON": {
+              "p": 0.9823,
+              "r": 0.9879,
+              "f1": 0.9851,
+              "support": 1575
+            },
+            "PHONE": {
+              "p": 0.9873,
+              "r": 0.9957,
+              "f1": 0.9915,
+              "support": 470
+            },
+            "POSTCODE": {
+              "p": 0.9429,
+              "r": 0.9,
+              "f1": 0.9209,
+              "support": 110
+            },
+            "STREET_ADDRESS": {
+              "p": 0.9844,
+              "r": 0.9921,
+              "f1": 0.9882,
+              "support": 254
+            },
+            "URL": {
+              "p": 0.9946,
+              "r": 1.0,
+              "f1": 0.9973,
+              "support": 556
+            },
+            "USERNAME": {
+              "p": 0.9355,
+              "r": 0.9531,
+              "f1": 0.9442,
+              "support": 213
+            },
+            "VEHICLE_ID": {
+              "p": 0.9826,
+              "r": 1.0,
+              "f1": 0.9912,
+              "support": 113
+            }
+          }
+        }
+      },
+      "gretel_pii_en_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 683.2,
+        "binary": {
+          "char_precision": 0.9925,
+          "char_recall": 0.9983,
+          "char_f1": 0.9954,
+          "specificity": 0.9974,
+          "span_binary_precision": 0.9831,
+          "span_binary_recall": 0.998,
+          "span_binary_f1": 0.9905
+        },
+        "typed": {
+          "typed_exact_f1": 0.4871,
+          "typed_relaxed_precision": 0.9368,
+          "typed_relaxed_recall": 0.9818,
+          "typed_relaxed_f1": 0.9588,
+          "per_class": {
+            "ACCOUNT_ID": {
+              "p": 0.9304,
+              "r": 0.9841,
+              "f1": 0.9565,
+              "support": 693
+            },
+            "API_KEY": {
+              "p": 0.8421,
+              "r": 1.0,
+              "f1": 0.9143,
+              "support": 16
+            },
+            "BANK_ACCOUNT": {
+              "p": 0.9076,
+              "r": 0.9643,
+              "f1": 0.9351,
+              "support": 112
+            },
+            "CREDIT_CARD": {
+              "p": 0.9792,
+              "r": 0.9947,
+              "f1": 0.9869,
+              "support": 189
+            },
+            "DATE_OF_BIRTH": {
+              "p": 0.9153,
+              "r": 0.9753,
+              "f1": 0.9443,
+              "support": 687
+            },
+            "DATE_TIME": {
+              "p": 0.7974,
+              "r": 0.9572,
+              "f1": 0.87,
+              "support": 444
+            },
+            "DEVICE_BIOMETRIC_ID": {
+              "p": 0.9664,
+              "r": 0.9746,
+              "f1": 0.9705,
+              "support": 118
+            },
+            "EMAIL": {
+              "p": 0.9908,
+              "r": 1.0,
+              "f1": 0.9954,
+              "support": 322
+            },
+            "IP_ADDRESS": {
+              "p": 0.9811,
+              "r": 1.0,
+              "f1": 0.9905,
+              "support": 312
+            },
+            "LOCATION": {
+              "p": 0.8952,
+              "r": 0.9307,
+              "f1": 0.9126,
+              "support": 101
+            },
+            "MEDICAL_ID": {
+              "p": 0.936,
+              "r": 0.9741,
+              "f1": 0.9547,
+              "support": 811
+            },
+            "NATIONAL_ID": {
+              "p": 0.9856,
+              "r": 0.9927,
+              "f1": 0.9892,
+              "support": 551
+            },
+            "ORGANIZATION": {
+              "p": 0.7925,
+              "r": 0.9333,
+              "f1": 0.8571,
+              "support": 45
+            },
+            "PASSWORD": {
+              "p": 0.8846,
+              "r": 1.0,
+              "f1": 0.9388,
+              "support": 23
+            },
+            "PERSON": {
+              "p": 0.9621,
+              "r": 0.9815,
+              "f1": 0.9717,
+              "support": 647
+            },
+            "PHONE": {
+              "p": 0.9603,
+              "r": 0.9963,
+              "f1": 0.9779,
+              "support": 267
+            },
+            "POSTCODE": {
+              "p": 0.9062,
+              "r": 0.9667,
+              "f1": 0.9355,
+              "support": 30
+            },
+            "STREET_ADDRESS": {
+              "p": 0.9775,
+              "r": 0.9931,
+              "f1": 0.9852,
+              "support": 437
+            },
+            "URL": {
+              "p": 0.8,
+              "r": 1.0,
+              "f1": 0.8889,
+              "support": 4
+            },
+            "USERNAME": {
+              "p": 0.9817,
+              "r": 0.9817,
+              "f1": 0.9817,
+              "support": 109
+            },
+            "VEHICLE_ID": {
+              "p": 0.9324,
+              "r": 0.9897,
+              "f1": 0.9602,
+              "support": 195
+            }
+          }
+        }
+      },
+      "gretel_finance_multi_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 197.3,
+        "binary": {
+          "char_precision": 0.9173,
+          "char_recall": 0.8666,
+          "char_f1": 0.8912,
+          "specificity": 0.9937,
+          "span_binary_precision": 0.8752,
+          "span_binary_recall": 0.8521,
+          "span_binary_f1": 0.8635
+        },
+        "typed": {
+          "typed_exact_f1": 0.3872,
+          "typed_relaxed_precision": 0.7929,
+          "typed_relaxed_recall": 0.8249,
+          "typed_relaxed_f1": 0.8086,
+          "per_class": {
+            "ACCOUNT_ID": {
+              "p": 0.8605,
+              "r": 0.881,
+              "f1": 0.8706,
+              "support": 84
+            },
+            "AGE": {
+              "p": 0.0,
+              "r": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "API_KEY": {
+              "p": 0.7407,
+              "r": 0.9524,
+              "f1": 0.8333,
+              "support": 21
+            },
+            "BANK_ACCOUNT": {
+              "p": 0.7876,
+              "r": 0.8318,
+              "f1": 0.8091,
+              "support": 214
+            },
+            "CREDIT_CARD": {
+              "p": 0.7838,
+              "r": 0.7838,
+              "f1": 0.7838,
+              "support": 74
+            },
+            "DATE_OF_BIRTH": {
+              "p": 0.6716,
+              "r": 0.8333,
+              "f1": 0.7438,
+              "support": 54
+            },
+            "DATE_TIME": {
+              "p": 0.7739,
+              "r": 0.8414,
+              "f1": 0.8062,
+              "support": 2794
+            },
+            "DEVICE_BIOMETRIC_ID": {
+              "p": 0.0,
+              "r": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "EMAIL": {
+              "p": 0.9141,
+              "r": 0.9746,
+              "f1": 0.9433,
+              "support": 393
+            },
+            "IP_ADDRESS": {
+              "p": 0.9672,
+              "r": 1.0,
+              "f1": 0.9833,
+              "support": 59
+            },
+            "LOCATION": {
+              "p": 0.3962,
+              "r": 0.84,
+              "f1": 0.5385,
+              "support": 25
+            },
+            "MEDICAL_ID": {
+              "p": 0.0,
+              "r": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "NATIONAL_ID": {
+              "p": 0.7143,
+              "r": 0.9223,
+              "f1": 0.8051,
+              "support": 103
+            },
+            "ORGANIZATION": {
+              "p": 0.7413,
+              "r": 0.8053,
+              "f1": 0.772,
+              "support": 1690
+            },
+            "PASSWORD": {
+              "p": 0.6786,
+              "r": 1.0,
+              "f1": 0.8085,
+              "support": 19
+            },
+            "PERSON": {
+              "p": 0.8505,
+              "r": 0.7487,
+              "f1": 0.7964,
+              "support": 2865
+            },
+            "PHONE": {
+              "p": 0.875,
+              "r": 0.9628,
+              "f1": 0.9168,
+              "support": 269
+            },
+            "POSTCODE": {
+              "p": 0.0,
+              "r": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "STREET_ADDRESS": {
+              "p": 0.7788,
+              "r": 0.897,
+              "f1": 0.8337,
+              "support": 1087
+            },
+            "URL": {
+              "p": 0.0,
+              "r": 0.0,
+              "f1": 0.0,
+              "support": 0
+            },
+            "USERNAME": {
+              "p": 0.5625,
+              "r": 0.8571,
+              "f1": 0.6792,
+              "support": 21
+            },
+            "VEHICLE_ID": {
+              "p": 0.0,
+              "r": 0.0,
+              "f1": 0.0,
+              "support": 0
+            }
+          }
+        },
+        "per_language": {
+          "de": {
+            "n": 130,
+            "char_f1": 0.8842,
+            "span_binary_f1": 0.8443,
+            "char_recall": 0.8482
+          },
+          "en": {
+            "n": 812,
+            "char_f1": 0.9081,
+            "span_binary_f1": 0.8889,
+            "char_recall": 0.8922
+          },
+          "es": {
+            "n": 95,
+            "char_f1": 0.8785,
+            "span_binary_f1": 0.8456,
+            "char_recall": 0.8307
+          },
+          "fr": {
+            "n": 106,
+            "char_f1": 0.8955,
+            "span_binary_f1": 0.8648,
+            "char_recall": 0.8907
+          },
+          "it": {
+            "n": 103,
+            "char_f1": 0.8696,
+            "span_binary_f1": 0.8294,
+            "char_recall": 0.8559
+          },
+          "nl": {
+            "n": 123,
+            "char_f1": 0.8238,
+            "span_binary_f1": 0.7925,
+            "char_recall": 0.7556
+          },
+          "sv": {
+            "n": 131,
+            "char_f1": 0.8735,
+            "span_binary_f1": 0.8287,
+            "char_recall": 0.8468
+          }
+        }
+      },
+      "nemotron_pii_ja_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 197.1,
+        "binary": {
+          "char_precision": 0.9992,
+          "char_recall": 0.9975,
+          "char_f1": 0.9983,
+          "specificity": 0.9998,
+          "span_binary_precision": 0.9991,
+          "span_binary_recall": 1.0,
+          "span_binary_f1": 0.9996
+        },
+        "typed": {
+          "typed_exact_f1": 0.4938,
+          "typed_relaxed_precision": 0.9979,
+          "typed_relaxed_recall": 0.9971,
+          "typed_relaxed_f1": 0.9975,
+          "per_class": {
+            "ACCOUNT_ID": {
+              "p": 0.9982,
+              "r": 1.0,
+              "f1": 0.9991,
+              "support": 543
+            },
+            "AGE": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 181
+            },
+            "API_KEY": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 7
+            },
+            "BANK_ACCOUNT": {
+              "p": 0.999,
+              "r": 1.0,
+              "f1": 0.9995,
+              "support": 977
+            },
+            "CREDIT_CARD": {
+              "p": 0.9787,
+              "r": 1.0,
+              "f1": 0.9892,
+              "support": 46
+            },
+            "DATE_OF_BIRTH": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 469
+            },
+            "DATE_TIME": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 1939
+            },
+            "DEVICE_BIOMETRIC_ID": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 75
+            },
+            "EMAIL": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 245
+            },
+            "IP_ADDRESS": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 143
+            },
+            "LOCATION": {
+              "p": 0.9862,
+              "r": 0.9637,
+              "f1": 0.9748,
+              "support": 744
+            },
+            "MEDICAL_ID": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 388
+            },
+            "NATIONAL_ID": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 45
+            },
+            "ORGANIZATION": {
+              "p": 0.9968,
+              "r": 1.0,
+              "f1": 0.9984,
+              "support": 1847
+            },
+            "PASSWORD": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 4
+            },
+            "PERSON": {
+              "p": 0.9987,
+              "r": 0.9987,
+              "f1": 0.9987,
+              "support": 1485
+            },
+            "PHONE": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 425
+            },
+            "POSTCODE": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 178
+            },
+            "STREET_ADDRESS": {
+              "p": 0.9966,
+              "r": 1.0,
+              "f1": 0.9983,
+              "support": 297
+            },
+            "URL": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 110
+            },
+            "USERNAME": {
+              "p": 1.0,
+              "r": 0.9922,
+              "f1": 0.9961,
+              "support": 129
+            },
+            "VEHICLE_ID": {
+              "p": 1.0,
+              "r": 1.0,
+              "f1": 1.0,
+              "support": 54
+            }
+          }
+        }
+      },
+      "clinical_deid_22lang_zeroshot": {
+        "n_docs": 1980,
+        "docs_per_sec": 54.1,
+        "binary": {
+          "char_precision": 0.9232,
+          "char_recall": 0.7429,
+          "char_f1": 0.8233,
+          "specificity": 0.9942,
+          "span_binary_precision": 0.9025,
+          "span_binary_recall": 0.7435,
+          "span_binary_f1": 0.8153
+        },
+        "per_language": {
+          "bg": {
+            "n": 90,
+            "char_f1": 0.7126,
+            "span_binary_f1": 0.7225,
+            "char_recall": 0.5715
+          },
+          "cs": {
+            "n": 90,
+            "char_f1": 0.845,
+            "span_binary_f1": 0.8178,
+            "char_recall": 0.7671
+          },
+          "da": {
+            "n": 90,
+            "char_f1": 0.8401,
+            "span_binary_f1": 0.824,
+            "char_recall": 0.757
+          },
+          "de": {
+            "n": 90,
+            "char_f1": 0.8217,
+            "span_binary_f1": 0.8042,
+            "char_recall": 0.7713
+          },
+          "el": {
+            "n": 90,
+            "char_f1": 0.8182,
+            "span_binary_f1": 0.7857,
+            "char_recall": 0.7253
+          },
+          "en": {
+            "n": 90,
+            "char_f1": 0.8755,
+            "span_binary_f1": 0.8621,
+            "char_recall": 0.8518
+          },
+          "es": {
+            "n": 90,
+            "char_f1": 0.8285,
+            "span_binary_f1": 0.8164,
+            "char_recall": 0.7881
+          },
+          "et": {
+            "n": 90,
+            "char_f1": 0.836,
+            "span_binary_f1": 0.8383,
+            "char_recall": 0.7456
+          },
+          "fi": {
+            "n": 90,
+            "char_f1": 0.8117,
+            "span_binary_f1": 0.7854,
+            "char_recall": 0.7101
+          },
+          "fr": {
+            "n": 90,
+            "char_f1": 0.8178,
+            "span_binary_f1": 0.8252,
+            "char_recall": 0.7385
+          },
+          "hr": {
+            "n": 90,
+            "char_f1": 0.7566,
+            "span_binary_f1": 0.7553,
+            "char_recall": 0.6257
+          },
+          "hu": {
+            "n": 90,
+            "char_f1": 0.8249,
+            "span_binary_f1": 0.8317,
+            "char_recall": 0.738
+          },
+          "it": {
+            "n": 90,
+            "char_f1": 0.7838,
+            "span_binary_f1": 0.7988,
+            "char_recall": 0.7318
+          },
+          "lt": {
+            "n": 90,
+            "char_f1": 0.9105,
+            "span_binary_f1": 0.8695,
+            "char_recall": 0.8602
+          },
+          "lv": {
+            "n": 90,
+            "char_f1": 0.7966,
+            "span_binary_f1": 0.8117,
+            "char_recall": 0.6919
+          },
+          "nl": {
+            "n": 90,
+            "char_f1": 0.8639,
+            "span_binary_f1": 0.8496,
+            "char_recall": 0.8224
+          },
+          "pl": {
+            "n": 90,
+            "char_f1": 0.828,
+            "span_binary_f1": 0.8182,
+            "char_recall": 0.7195
+          },
+          "pt": {
+            "n": 90,
+            "char_f1": 0.7965,
+            "span_binary_f1": 0.7793,
+            "char_recall": 0.7341
+          },
+          "ro": {
+            "n": 90,
+            "char_f1": 0.7635,
+            "span_binary_f1": 0.8039,
+            "char_recall": 0.6501
+          },
+          "sk": {
+            "n": 90,
+            "char_f1": 0.8409,
+            "span_binary_f1": 0.8152,
+            "char_recall": 0.7637
+          },
+          "sl": {
+            "n": 90,
+            "char_f1": 0.7966,
+            "span_binary_f1": 0.7843,
+            "char_recall": 0.6811
+          },
+          "sv": {
+            "n": 90,
+            "char_f1": 0.8957,
+            "span_binary_f1": 0.8775,
+            "char_recall": 0.866
+          }
+        }
+      }
+    },
+    "macro_char_f1": 0.9388,
+    "macro_span_binary_f1": 0.929
+  },
+  "piiranha_v1": {
+    "model_path": "iiiorg/piiranha-v1-detect-personal-information",
+    "num_parameters": 278232594,
+    "eval_max_length": 256,
+    "benchmarks": {
+      "nemotron_pii_en_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 234.8,
+        "binary": {
+          "char_precision": 0.9833,
+          "char_recall": 0.3626,
+          "char_f1": 0.5298,
+          "specificity": 0.9992,
+          "span_binary_precision": 0.9828,
+          "span_binary_recall": 0.4335,
+          "span_binary_f1": 0.6017
+        }
+      },
+      "gretel_pii_en_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 672.1,
+        "binary": {
+          "char_precision": 0.9769,
+          "char_recall": 0.5466,
+          "char_f1": 0.701,
+          "specificity": 0.9955,
+          "span_binary_precision": 0.9754,
+          "span_binary_recall": 0.5374,
+          "span_binary_f1": 0.693
+        }
+      },
+      "gretel_finance_multi_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 202.2,
+        "binary": {
+          "char_precision": 0.8493,
+          "char_recall": 0.3359,
+          "char_f1": 0.4814,
+          "specificity": 0.9952,
+          "span_binary_precision": 0.8386,
+          "span_binary_recall": 0.2863,
+          "span_binary_f1": 0.4269
+        },
+        "per_language": {
+          "de": {
+            "n": 130,
+            "char_f1": 0.5036,
+            "span_binary_f1": 0.4372,
+            "char_recall": 0.367
+          },
+          "en": {
+            "n": 812,
+            "char_f1": 0.4768,
+            "span_binary_f1": 0.425,
+            "char_recall": 0.3317
+          },
+          "es": {
+            "n": 95,
+            "char_f1": 0.4462,
+            "span_binary_f1": 0.3887,
+            "char_recall": 0.3011
+          },
+          "fr": {
+            "n": 106,
+            "char_f1": 0.5345,
+            "span_binary_f1": 0.4692,
+            "char_recall": 0.3785
+          },
+          "it": {
+            "n": 103,
+            "char_f1": 0.5034,
+            "span_binary_f1": 0.4525,
+            "char_recall": 0.3511
+          },
+          "nl": {
+            "n": 123,
+            "char_f1": 0.4442,
+            "span_binary_f1": 0.3764,
+            "char_recall": 0.2999
+          },
+          "sv": {
+            "n": 131,
+            "char_f1": 0.4977,
+            "span_binary_f1": 0.4558,
+            "char_recall": 0.3566
+          }
+        }
+      },
+      "nemotron_pii_ja_test": {
+        "n_docs": 1500,
+        "docs_per_sec": 318.4,
+        "binary": {
+          "char_precision": 0.9959,
+          "char_recall": 0.379,
+          "char_f1": 0.5491,
+          "specificity": 0.9997,
+          "span_binary_precision": 0.9902,
+          "span_binary_recall": 0.4258,
+          "span_binary_f1": 0.5955
+        }
+      },
+      "clinical_deid_22lang_zeroshot": {
+        "n_docs": 1980,
+        "docs_per_sec": 61.0,
+        "binary": {
+          "char_precision": 0.9626,
+          "char_recall": 0.4201,
+          "char_f1": 0.5849,
+          "specificity": 0.9985,
+          "span_binary_precision": 0.9635,
+          "span_binary_recall": 0.4395,
+          "span_binary_f1": 0.6036
+        },
+        "per_language": {
+          "bg": {
+            "n": 90,
+            "char_f1": 0.5247,
+            "span_binary_f1": 0.5863,
+            "char_recall": 0.3639
+          },
+          "cs": {
+            "n": 90,
+            "char_f1": 0.5593,
+            "span_binary_f1": 0.5837,
+            "char_recall": 0.3954
+          },
+          "da": {
+            "n": 90,
+            "char_f1": 0.5224,
+            "span_binary_f1": 0.5686,
+            "char_recall": 0.3587
+          },
+          "de": {
+            "n": 90,
+            "char_f1": 0.6178,
+            "span_binary_f1": 0.6063,
+            "char_recall": 0.4517
+          },
+          "el": {
+            "n": 90,
+            "char_f1": 0.6626,
+            "span_binary_f1": 0.6901,
+            "char_recall": 0.5066
+          },
+          "en": {
+            "n": 90,
+            "char_f1": 0.6622,
+            "span_binary_f1": 0.6557,
+            "char_recall": 0.4974
+          },
+          "es": {
+            "n": 90,
+            "char_f1": 0.6102,
+            "span_binary_f1": 0.6086,
+            "char_recall": 0.4454
+          },
+          "et": {
+            "n": 90,
+            "char_f1": 0.6276,
+            "span_binary_f1": 0.639,
+            "char_recall": 0.4676
+          },
+          "fi": {
+            "n": 90,
+            "char_f1": 0.607,
+            "span_binary_f1": 0.6265,
+            "char_recall": 0.4459
+          },
+          "fr": {
+            "n": 90,
+            "char_f1": 0.5317,
+            "span_binary_f1": 0.5503,
+            "char_recall": 0.3697
+          },
+          "hr": {
+            "n": 90,
+            "char_f1": 0.5917,
+            "span_binary_f1": 0.6179,
+            "char_recall": 0.4267
+          },
+          "hu": {
+            "n": 90,
+            "char_f1": 0.5548,
+            "span_binary_f1": 0.5687,
+            "char_recall": 0.3872
+          },
+          "it": {
+            "n": 90,
+            "char_f1": 0.5779,
+            "span_binary_f1": 0.6089,
+            "char_recall": 0.4139
+          },
+          "lt": {
+            "n": 90,
+            "char_f1": 0.4777,
+            "span_binary_f1": 0.5492,
+            "char_recall": 0.3209
+          },
+          "lv": {
+            "n": 90,
+            "char_f1": 0.5158,
+            "span_binary_f1": 0.5359,
+            "char_recall": 0.3546
+          },
+          "nl": {
+            "n": 90,
+            "char_f1": 0.6398,
+            "span_binary_f1": 0.6614,
+            "char_recall": 0.4763
+          },
+          "pl": {
+            "n": 90,
+            "char_f1": 0.6365,
+            "span_binary_f1": 0.6493,
+            "char_recall": 0.4752
+          },
+          "pt": {
+            "n": 90,
+            "char_f1": 0.5547,
+            "span_binary_f1": 0.5449,
+            "char_recall": 0.3907
+          },
+          "ro": {
+            "n": 90,
+            "char_f1": 0.596,
+            "span_binary_f1": 0.5959,
+            "char_recall": 0.4279
+          },
+          "sk": {
+            "n": 90,
+            "char_f1": 0.6184,
+            "span_binary_f1": 0.6235,
+            "char_recall": 0.4548
+          },
+          "sl": {
+            "n": 90,
+            "char_f1": 0.5914,
+            "span_binary_f1": 0.6167,
+            "char_recall": 0.4259
+          },
+          "sv": {
+            "n": 90,
+            "char_f1": 0.536,
+            "span_binary_f1": 0.5643,
+            "char_recall": 0.3713
+          }
+        }
+      }
+    },
+    "macro_char_f1": 0.5692,
+    "macro_span_binary_f1": 0.5841
+  }
+}

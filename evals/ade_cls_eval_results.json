@@ -1,0 +1,104 @@
+{
+  "small": {
+    "base_model": "jhu-clsp/mmBERT-small",
+    "num_parameters": 140642306,
+    "train_samples": 13743,
+    "val_samples": 1526,
+    "test_samples": 5879,
+    "epochs": 5.0,
+    "lr": 5e-05,
+    "elapsed_seconds": 191.9,
+    "val_metrics": {
+      "eval_loss": 0.24848556518554688,
+      "eval_accuracy": 0.9423,
+      "eval_precision": 0.8189,
+      "eval_recall": 0.832,
+      "eval_f1": 0.8254,
+      "eval_roc_auc": 0.977,
+      "eval_runtime": 0.5442,
+      "eval_samples_per_second": 2804.202,
+      "eval_steps_per_second": 44.103,
+      "epoch": 5.0
+    },
+    "test_metrics": {
+      "test_loss": 0.3052420914173126,
+      "test_accuracy": 0.9286,
+      "test_precision": 0.9083,
+      "test_recall": 0.8335,
+      "test_f1": 0.8693,
+      "test_roc_auc": 0.9775,
+      "test_runtime": 1.4977,
+      "test_samples_per_second": 3925.345,
+      "test_steps_per_second": 61.427,
+      "epoch": 5.0
+    }
+  },
+  "base": {
+    "base_model": "jhu-clsp/mmBERT-base",
+    "num_parameters": 307531778,
+    "train_samples": 13743,
+    "val_samples": 1526,
+    "test_samples": 5879,
+    "epochs": 5.0,
+    "lr": 3e-05,
+    "elapsed_seconds": 301.4,
+    "val_metrics": {
+      "eval_loss": 0.23570409417152405,
+      "eval_accuracy": 0.9443,
+      "eval_precision": 0.8395,
+      "eval_recall": 0.816,
+      "eval_f1": 0.8276,
+      "eval_roc_auc": 0.9755,
+      "eval_runtime": 0.5356,
+      "eval_samples_per_second": 2849.39,
+      "eval_steps_per_second": 44.813,
+      "epoch": 5.0
+    },
+    "test_metrics": {
+      "test_loss": 0.27038922905921936,
+      "test_accuracy": 0.9352,
+      "test_precision": 0.9075,
+      "test_recall": 0.8604,
+      "test_f1": 0.8833,
+      "test_roc_auc": 0.9803,
+      "test_runtime": 1.5048,
+      "test_samples_per_second": 3906.922,
+      "test_steps_per_second": 61.139,
+      "epoch": 5.0
+    }
+  },
+  "biomedbert": {
+    "base_model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+    "num_parameters": 109483778,
+    "train_samples": 13743,
+    "val_samples": 1526,
+    "test_samples": 5879,
+    "epochs": 5.0,
+    "lr": 3e-05,
+    "elapsed_seconds": 146.7,
+    "val_metrics": {
+      "eval_loss": 0.1780860722064972,
+      "eval_accuracy": 0.9358,
+      "eval_precision": 0.7754,
+      "eval_recall": 0.856,
+      "eval_f1": 0.8137,
+      "eval_roc_auc": 0.9722,
+      "eval_runtime": 0.3331,
+      "eval_samples_per_second": 4580.583,
+      "eval_steps_per_second": 72.041,
+      "epoch": 5.0
+    },
+    "test_metrics": {
+      "test_loss": 0.17380006611347198,
+      "test_accuracy": 0.936,
+      "test_precision": 0.8801,
+      "test_recall": 0.898,
+      "test_f1": 0.889,
+      "test_roc_auc": 0.9792,
+      "test_runtime": 0.7408,
+      "test_samples_per_second": 7936.284,
+      "test_steps_per_second": 124.194,
+      "epoch": 5.0
+    }
+  }
+}

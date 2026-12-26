@@ -1,0 +1,104 @@
+{
+  "small": {
+    "base_model": "jhu-clsp/mmBERT-small",
+    "num_parameters": 140643461,
+    "train_samples": 5704,
+    "val_samples": 727,
+    "test_samples": 1140,
+    "epochs": 6.0,
+    "lr": 6e-05,
+    "elapsed_seconds": 173.4,
+    "val_metrics": {
+      "eval_loss": 0.1366996020078659,
+      "eval_entity_precision": 0.803,
+      "eval_entity_recall": 0.8506,
+      "eval_entity_f1": 0.8261,
+      "eval_drug_f1": 0.9093,
+      "eval_adverse_effect_f1": 0.753,
+      "eval_runtime": 0.545,
+      "eval_samples_per_second": 1333.997,
+      "eval_steps_per_second": 22.019,
+      "epoch": 6.0
+    },
+    "test_metrics": {
+      "test_loss": 0.15833403170108795,
+      "test_entity_precision": 0.7776,
+      "test_entity_recall": 0.8178,
+      "test_entity_f1": 0.7972,
+      "test_drug_f1": 0.855,
+      "test_adverse_effect_f1": 0.7453,
+      "test_runtime": 0.696,
+      "test_samples_per_second": 1637.997,
+      "test_steps_per_second": 25.863,
+      "epoch": 6.0
+    }
+  },
+  "base": {
+    "base_model": "jhu-clsp/mmBERT-base",
+    "num_parameters": 307534085,
+    "train_samples": 5704,
+    "val_samples": 727,
+    "test_samples": 1140,
+    "epochs": 6.0,
+    "lr": 4e-05,
+    "elapsed_seconds": 276.3,
+    "val_metrics": {
+      "eval_loss": 0.1137014850974083,
+      "eval_entity_precision": 0.7799,
+      "eval_entity_recall": 0.859,
+      "eval_entity_f1": 0.8175,
+      "eval_drug_f1": 0.9086,
+      "eval_adverse_effect_f1": 0.7385,
+      "eval_runtime": 0.5167,
+      "eval_samples_per_second": 1406.872,
+      "eval_steps_per_second": 23.222,
+      "epoch": 6.0
+    },
+    "test_metrics": {
+      "test_loss": 0.12532541155815125,
+      "test_entity_precision": 0.7362,
+      "test_entity_recall": 0.8037,
+      "test_entity_f1": 0.7685,
+      "test_drug_f1": 0.8456,
+      "test_adverse_effect_f1": 0.6994,
+      "test_runtime": 0.6932,
+      "test_samples_per_second": 1644.512,
+      "test_steps_per_second": 25.966,
+      "epoch": 6.0
+    }
+  },
+  "biomedbert": {
+    "base_model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+    "num_parameters": 108895493,
+    "train_samples": 5704,
+    "val_samples": 727,
+    "test_samples": 1140,
+    "epochs": 6.0,
+    "lr": 4e-05,
+    "elapsed_seconds": 145.0,
+    "val_metrics": {
+      "eval_loss": 0.10241293907165527,
+      "eval_entity_precision": 0.7753,
+      "eval_entity_recall": 0.8919,
+      "eval_entity_f1": 0.8295,
+      "eval_drug_f1": 0.9065,
+      "eval_adverse_effect_f1": 0.7619,
+      "eval_runtime": 0.3772,
+      "eval_samples_per_second": 1927.592,
+      "eval_steps_per_second": 31.817,
+      "epoch": 6.0
+    },
+    "test_metrics": {
+      "test_loss": 0.12824855744838715,
+      "test_entity_precision": 0.7457,
+      "test_entity_recall": 0.8609,
+      "test_entity_f1": 0.7992,
+      "test_drug_f1": 0.8758,
+      "test_adverse_effect_f1": 0.7316,
+      "test_runtime": 0.5181,
+      "test_samples_per_second": 2200.285,
+      "test_steps_per_second": 34.741,
+      "epoch": 6.0
+    }
+  }
+}

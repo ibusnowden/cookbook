@@ -1,0 +1,92 @@
+{
+  "mmbert_punct_small": {
+    "model_path": "runs/mmbert-punctuation-truecase-small/final_model",
+    "num_parameters": 140650776,
+    "docs_per_sec": 625.2,
+    "all_languages": {
+      "period_f1": 0.8932,
+      "comma_f1": 0.7893,
+      "question_f1": 0.8123,
+      "core_punct_macro_f1": 0.8316,
+      "all_punct_micro_f1": 0.8314,
+      "case_acc": 0.9781,
+      "case_cap_f1": 0.8948
+    },
+    "en_de_fr_it": {
+      "period_f1": 0.9156,
+      "comma_f1": 0.8489,
+      "question_f1": 0.8392,
+      "core_punct_macro_f1": 0.8679,
+      "all_punct_micro_f1": 0.8713,
+      "case_acc": 0.9805,
+      "case_cap_f1": 0.9149
+    },
+    "beyond_4_languages": {
+      "period_f1": 0.872,
+      "comma_f1": 0.7429,
+      "question_f1": 0.7574,
+      "core_punct_macro_f1": 0.7908,
+      "all_punct_micro_f1": 0.7961,
+      "case_acc": 0.9762,
+      "case_cap_f1": 0.8741
+    }
+  },
+  "mmbert_punct_base": {
+    "model_path": "runs/mmbert-punctuation-truecase-base/final_model",
+    "num_parameters": 307548696,
+    "docs_per_sec": 771.2,
+    "all_languages": {
+      "period_f1": 0.8949,
+      "comma_f1": 0.7613,
+      "question_f1": 0.8062,
+      "core_punct_macro_f1": 0.8208,
+      "all_punct_micro_f1": 0.8186,
+      "case_acc": 0.9764,
+      "case_cap_f1": 0.8845
+    },
+    "en_de_fr_it": {
+      "period_f1": 0.9213,
+      "comma_f1": 0.8557,
+      "question_f1": 0.8344,
+      "core_punct_macro_f1": 0.8705,
+      "all_punct_micro_f1": 0.877,
+      "case_acc": 0.9812,
+      "case_cap_f1": 0.9174
+    },
+    "beyond_4_languages": {
+      "period_f1": 0.8692,
+      "comma_f1": 0.6836,
+      "question_f1": 0.7489,
+      "core_punct_macro_f1": 0.7672,
+      "all_punct_micro_f1": 0.7648,
+      "case_acc": 0.9723,
+      "case_cap_f1": 0.8498
+    }
+  },
+  "oliverguhr_large": {
+    "model_path": "oliverguhr/fullstop-punctuation-multilang-large",
+    "num_parameters": 558846982,
+    "docs_per_sec": 779.8,
+    "all_languages": {
+      "period_f1": 0.7968,
+      "comma_f1": 0.6088,
+      "question_f1": 0.7318,
+      "core_punct_macro_f1": 0.7125,
+      "all_punct_micro_f1": 0.6734
+    },
+    "en_de_fr_it": {
+      "period_f1": 0.8317,
+      "comma_f1": 0.7621,
+      "question_f1": 0.8361,
+      "core_punct_macro_f1": 0.81,
+      "all_punct_micro_f1": 0.7609
+    },
+    "beyond_4_languages": {
+      "period_f1": 0.7628,
+      "comma_f1": 0.4688,
+      "question_f1": 0.5616,
+      "core_punct_macro_f1": 0.5977,
+      "all_punct_micro_f1": 0.5891
+    }
+  }
+}
