@@ -116,7 +116,7 @@ def score_pairs(model, tokenizer, pairs, max_length=1024, batch_size=64, device=
         enc = tokenizer(
             qs,
             ps,
-            truncation="only_second",
+            truncation=True,
             max_length=max_length,
             padding=True,
             return_tensors="pt",
@@ -151,7 +151,8 @@ def main():
         bm25_baselines[b] = bm
 
     mldr_path = Path(args.data_dir) / "mldr_heldout_triplets.jsonl"
-    mldr_rows = [json.loads(line) for line in mldr_path.read_text().splitlines()]
+    with open(mldr_path, encoding="utf-8") as f:
+        mldr_rows = [json.loads(line) for line in f if line.strip()]
     print(f"Loaded {len(mldr_rows)} held-out MLDR 13-language long-doc triplets.", flush=True)
 
     results = {"bm25_baseline": bm25_baselines}

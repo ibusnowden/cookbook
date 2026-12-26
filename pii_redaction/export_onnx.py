@@ -87,9 +87,16 @@ def main():
             inp = tokenizer(text, return_tensors="np")
             lo = sess.run(["logits"], {"input_ids": inp["input_ids"], "attention_mask": inp["attention_mask"]})[0]
             max_diff = max(max_diff, float(np.max(np.abs(pt_logits - lo))))
-            p1, p2 = np.argmax(pt_logits, axis=-1), np.argmax(lo, axis=-1)
-            total += p1.size
-            agrees += int(np.sum(p1 == p2))
+            if pt_logits.shape[-1] == 1:
+                # Single-logit regression / reranker: verify sigmoid probability parity (< 0.03 tolerance)
+                s1 = 1.0 / (1.0 + np.exp(-pt_logits))
+                s2 = 1.0 / (1.0 + np.exp(-lo))
+                total += s1.size
+                agrees += int(np.sum(np.abs(s1 - s2) < 0.03))
+            else:
+                p1, p2 = np.argmax(pt_logits, axis=-1), np.argmax(lo, axis=-1)
+                total += p1.size
+                agrees += int(np.sum(p1 == p2))
         return sess, agrees / max(1, total), max_diff
 
     pt_cache = []

@@ -77,7 +77,8 @@ def main():
     args = parser.parse_args()
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    test_rows = [json.loads(line) for line in (Path(args.data_dir) / "test.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
+    with open(Path(args.data_dir) / "test.jsonl", encoding="utf-8") as f:
+        test_rows = [json.loads(line) for line in f if line.strip()]
 
     # Stratified held-out sample across all 10 scripts
     by_script = {}

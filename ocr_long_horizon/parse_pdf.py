@@ -14,29 +14,34 @@ import pypdfium2 as pdfium
 from PIL import Image
 
 
-def render_pdf_pages(pdf_path: str, size: int = 512, max_pages: int = 100):
+def render_pdf_pages(pdf_path: str, longest_edge: int = 1024, max_pages: int = 100):
     pdf = pdfium.PdfDocument(pdf_path)
     n = min(len(pdf), max_pages)
     images = []
     for i in range(n):
         page = pdf[i]
-        bmp = page.render(scale=2.0)
-        im = bmp.to_pil().convert("RGB")
-        im.thumbnail((size, size), Image.Resampling.LANCZOS)
-        canvas = Image.new("RGB", (size, size), (255, 255, 255))
-        canvas.paste(im, ((size - im.width) // 2, (size - im.height) // 2))
-        images.append(canvas)
+        w, h = page.get_size()
+        scale = min(max(longest_edge / max(w, h, 1.0), 1.0), 3.0)
+        im = page.render(scale=scale).to_pil().convert("RGB")
+        iw, ih = im.size
+        if max(iw, ih) > longest_edge:
+            s = longest_edge / float(max(iw, ih))
+            im = im.resize((max(32, int(round(iw * s))), max(32, int(round(ih * s)))), Image.Resampling.LANCZOS)
+        images.append(im)
+    pdf.close()
     return images
 
 
-def parse_local_transformers(model_id: str, images, pages_per_shot: int = 10):
+def parse_local_transformers(model_id: str, images, pages_per_shot: int = 4):
     import torch
     from transformers import AutoProcessor, Idefics3ForConditionalGeneration
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     processor = AutoProcessor.from_pretrained(model_id)
     if hasattr(processor, "image_processor"):
-        processor.image_processor.do_image_splitting = False
+        processor.image_processor.do_image_splitting = True
+        processor.image_processor.size = {"longest_edge": 1024}
+        processor.image_processor.max_image_size = {"longest_edge": 512}
     model = Idefics3ForConditionalGeneration.from_pretrained(
         model_id,
         torch_dtype=torch.bfloat16 if device == "cuda" else torch.float32,

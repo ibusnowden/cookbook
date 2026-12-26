@@ -201,8 +201,7 @@ def main():
     (model_dir / "README.md").write_text(readme, encoding="utf-8")
 
     api = HfApi()
-    api.create_repo(repo_id=args.repo_id, repo_type="model",
-        ignore_patterns=["training_args.bin", "*.log"], exist_ok=True)
+    api.create_repo(repo_id=args.repo_id, repo_type="model", exist_ok=True)
     api.upload_folder(
         folder_path=str(model_dir),
         repo_id=args.repo_id,

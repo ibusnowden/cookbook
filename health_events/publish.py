@@ -217,8 +217,7 @@ def main():
         repo_id = f"{repo_prefix}-{variant}"
         readme = builder(repo_id, variant, summaries, onnx_report)
         (model_dir / "README.md").write_text(readme, encoding="utf-8")
-        api.create_repo(repo_id=repo_id, repo_type="model",
-        ignore_patterns=["training_args.bin", "*.log"], exist_ok=True)
+        api.create_repo(repo_id=repo_id, repo_type="model", exist_ok=True)
         api.upload_folder(
             folder_path=str(model_dir),
             repo_id=repo_id,

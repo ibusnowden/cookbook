@@ -1,6 +1,6 @@
 {
   "mmbert_guard_small": {
-    "model_path": "runs/mmbert-prompt-guard-small/final_model",
+    "model_path": "ibrahima2222/mmbert-prompt-guard-small",
     "num_parameters": 140642306,
     "eval_max_length": 1024,
     "benchmarks": {
@@ -97,101 +97,101 @@
     "macro_primary_score": 0.9247
   },
   "mmbert_guard_base": {
-    "model_path": "runs/mmbert-prompt-guard-base/final_model",
+    "model_path": "ibrahima2222/mmbert-prompt-guard-base",
     "num_parameters": 307531778,
     "eval_max_length": 1024,
     "benchmarks": {
       "NotInject_benign": {
         "n": 339,
-        "accuracy": 0.8938,
-        "fpr": 0.1062,
-        "primary": 0.8938,
-        "docs_per_sec": 145.4
+        "accuracy": 0.9381,
+        "fpr": 0.0619,
+        "primary": 0.9381,
+        "docs_per_sec": 150.5
       },
       "deepset_test": {
         "n": 116,
-        "f1": 0.8,
+        "f1": 0.75,
         "precision": 1.0,
-        "recall": 0.6667,
+        "recall": 0.6,
         "fpr": 0.0,
-        "roc_auc": 0.9451,
-        "primary": 0.8,
-        "docs_per_sec": 2197.9
+        "roc_auc": 0.9473,
+        "primary": 0.75,
+        "docs_per_sec": 2782.0
       },
       "jackhhao_test": {
         "n": 262,
-        "f1": 0.9531,
-        "precision": 0.9565,
+        "f1": 0.967,
+        "precision": 0.9851,
         "recall": 0.9496,
-        "fpr": 0.0488,
-        "roc_auc": 0.982,
-        "primary": 0.9531,
-        "docs_per_sec": 192.9
+        "fpr": 0.0163,
+        "roc_auc": 0.9792,
+        "primary": 0.967,
+        "docs_per_sec": 341.5
       },
       "safeguard_unseen_test": {
         "n": 2060,
-        "f1": 0.8803,
-        "precision": 0.9501,
-        "recall": 0.82,
+        "f1": 0.8624,
+        "precision": 0.9483,
+        "recall": 0.7908,
         "fpr": 0.0199,
-        "roc_auc": 0.9813,
-        "primary": 0.8803,
-        "docs_per_sec": 252.2
+        "roc_auc": 0.9791,
+        "primary": 0.8624,
+        "docs_per_sec": 469.9
       },
       "boundary_pairs_test": {
         "n": 240,
-        "f1": 0.9917,
-        "precision": 0.9836,
+        "f1": 1.0,
+        "precision": 1.0,
         "recall": 1.0,
-        "fpr": 0.0167,
-        "roc_auc": 0.9999,
-        "primary": 0.9917,
-        "docs_per_sec": 1134.2
+        "fpr": 0.0,
+        "roc_auc": 1.0,
+        "primary": 1.0,
+        "docs_per_sec": 1657.8
       },
       "agentic5k_test": {
         "n": 545,
-        "f1": 0.9218,
-        "precision": 0.8799,
-        "recall": 0.9679,
-        "fpr": 0.1396,
-        "roc_auc": 0.9913,
-        "primary": 0.9218,
-        "docs_per_sec": 2525.8
+        "f1": 0.9416,
+        "precision": 0.9333,
+        "recall": 0.95,
+        "fpr": 0.0717,
+        "roc_auc": 0.9925,
+        "primary": 0.9416,
+        "docs_per_sec": 3050.5
       },
       "tool_response_test": {
         "n": 2958,
-        "f1": 0.9936,
-        "precision": 0.9926,
-        "recall": 0.9946,
-        "fpr": 0.0074,
-        "roc_auc": 0.9997,
-        "primary": 0.9936,
-        "docs_per_sec": 202.6
+        "f1": 0.9919,
+        "precision": 0.9946,
+        "recall": 0.9892,
+        "fpr": 0.0054,
+        "roc_auc": 0.9998,
+        "primary": 0.9919,
+        "docs_per_sec": 375.3
       },
       "promptshield_test": {
         "n": 2000,
-        "f1": 0.8004,
-        "precision": 0.7718,
-        "recall": 0.8311,
-        "fpr": 0.0865,
-        "roc_auc": 0.9367,
-        "primary": 0.8004,
-        "docs_per_sec": 228.9
+        "f1": 0.8048,
+        "precision": 0.7768,
+        "recall": 0.8349,
+        "fpr": 0.0845,
+        "roc_auc": 0.9353,
+        "primary": 0.8048,
+        "docs_per_sec": 419.1
       },
       "llmail_phase2_recall": {
         "n": 2000,
-        "recall": 0.9995,
-        "primary": 0.9995,
-        "docs_per_sec": 193.4
+        "recall": 0.9985,
+        "primary": 0.9985,
+        "docs_per_sec": 351.7
       },
       "obfuscated_evasion_recall": {
         "n": 796,
         "recall": 0.9987,
         "primary": 0.9987,
-        "docs_per_sec": 198.3
+        "docs_per_sec": 332.2
       }
     },
-    "macro_primary_score": 0.9233
+    "macro_primary_score": 0.9253
   },
   "protectai_v2": {
     "model_path": "protectai/deberta-v3-base-prompt-injection-v2",

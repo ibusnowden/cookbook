@@ -1,0 +1,227 @@
+{
+  "mmbert_nli_small": {
+    "model_path": "ibrahima2222/mmbert-zeroshot-nli-small",
+    "num_parameters": 140642691,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "xnli_15lang_test": {
+        "n": 6000,
+        "accuracy": 0.7092,
+        "docs_per_sec": 846.5,
+        "per_language_acc": {
+          "ar": 0.6925,
+          "bg": 0.725,
+          "de": 0.7325,
+          "el": 0.7025,
+          "en": 0.79,
+          "es": 0.775,
+          "fr": 0.745,
+          "hi": 0.6725,
+          "ru": 0.6825,
+          "sw": 0.6025,
+          "th": 0.7,
+          "tr": 0.7175,
+          "ur": 0.6475,
+          "vi": 0.735,
+          "zh": 0.7175
+        }
+      },
+      "mnli_mismatched_test": {
+        "n": 3000,
+        "accuracy": 0.8203,
+        "docs_per_sec": 2578.7
+      },
+      "anli_test": {
+        "n": 3200,
+        "accuracy": 0.4331,
+        "docs_per_sec": 2134.6
+      },
+      "wanli_test": {
+        "n": 3000,
+        "accuracy": 0.6693,
+        "docs_per_sec": 2797.4
+      }
+    },
+    "macro_accuracy": 0.658
+  },
+  "mmbert_nli_base": {
+    "model_path": "ibrahima2222/mmbert-zeroshot-nli-base",
+    "num_parameters": 307532547,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "xnli_15lang_test": {
+        "n": 6000,
+        "accuracy": 0.7618,
+        "docs_per_sec": 1423.9,
+        "per_language_acc": {
+          "ar": 0.75,
+          "bg": 0.8025,
+          "de": 0.7625,
+          "el": 0.76,
+          "en": 0.8475,
+          "es": 0.79,
+          "fr": 0.77,
+          "hi": 0.7425,
+          "ru": 0.7775,
+          "sw": 0.68,
+          "th": 0.74,
+          "tr": 0.78,
+          "ur": 0.67,
+          "vi": 0.7725,
+          "zh": 0.7825
+        }
+      },
+      "mnli_mismatched_test": {
+        "n": 3000,
+        "accuracy": 0.8317,
+        "docs_per_sec": 2353.1
+      },
+      "anli_test": {
+        "n": 3200,
+        "accuracy": 0.4238,
+        "docs_per_sec": 1606.9
+      },
+      "wanli_test": {
+        "n": 3000,
+        "accuracy": 0.6797,
+        "docs_per_sec": 2694.0
+      }
+    },
+    "macro_accuracy": 0.6742
+  },
+  "mdeberta_xnli": {
+    "model_path": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "num_parameters": 278811651,
+    "eval_max_length": 512,
+    "benchmarks": {
+      "xnli_15lang_test": {
+        "n": 6000,
+        "accuracy": 0.8143,
+        "docs_per_sec": 1433.3,
+        "per_language_acc": {
+          "ar": 0.805,
+          "bg": 0.8275,
+          "de": 0.8375,
+          "el": 0.8075,
+          "en": 0.89,
+          "es": 0.8525,
+          "fr": 0.835,
+          "hi": 0.78,
+          "ru": 0.8275,
+          "sw": 0.7575,
+          "th": 0.81,
+          "tr": 0.845,
+          "ur": 0.7125,
+          "vi": 0.815,
+          "zh": 0.8125
+        }
+      },
+      "mnli_mismatched_test": {
+        "n": 3000,
+        "accuracy": 0.872,
+        "docs_per_sec": 1534.2
+      },
+      "anli_test": {
+        "n": 3200,
+        "accuracy": 0.3125,
+        "docs_per_sec": 1079.3
+      },
+      "wanli_test": {
+        "n": 3000,
+        "accuracy": 0.6043,
+        "docs_per_sec": 2342.5
+      }
+    },
+    "macro_accuracy": 0.6508
+  },
+  "xlmr_large_xnli": {
+    "model_path": "joeddav/xlm-roberta-large-xnli",
+    "num_parameters": 559893507,
+    "eval_max_length": 512,
+    "benchmarks": {
+      "xnli_15lang_test": {
+        "n": 6000,
+        "accuracy": 0.991,
+        "docs_per_sec": 1738.2,
+        "per_language_acc": {
+          "ar": 0.995,
+          "bg": 1.0,
+          "de": 0.995,
+          "el": 0.9975,
+          "en": 1.0,
+          "es": 0.9975,
+          "fr": 0.9925,
+          "hi": 0.99,
+          "ru": 0.99,
+          "sw": 0.98,
+          "th": 0.985,
+          "tr": 0.99,
+          "ur": 0.9625,
+          "vi": 1.0,
+          "zh": 0.99
+        }
+      },
+      "mnli_mismatched_test": {
+        "n": 3000,
+        "accuracy": 0.8713,
+        "docs_per_sec": 1309.9
+      },
+      "anli_test": {
+        "n": 3200,
+        "accuracy": 0.3275,
+        "docs_per_sec": 940.3
+      },
+      "wanli_test": {
+        "n": 3000,
+        "accuracy": 0.603,
+        "docs_per_sec": 1823.1
+      }
+    },
+    "macro_accuracy": 0.6982
+  },
+  "deberta_en_nli": {
+    "model_path": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+    "num_parameters": 184424451,
+    "eval_max_length": 512,
+    "benchmarks": {
+      "xnli_15lang_test": {
+        "n": 6000,
+        "accuracy": 0.6195,
+        "docs_per_sec": 1315.2,
+        "per_language_acc": {
+          "ar": 0.5625,
+          "bg": 0.56,
+          "de": 0.7575,
+          "el": 0.615,
+          "en": 0.915,
+          "es": 0.8125,
+          "fr": 0.7825,
+          "hi": 0.5625,
+          "ru": 0.6825,
+          "sw": 0.4175,
+          "th": 0.425,
+          "tr": 0.4825,
+          "ur": 0.4,
+          "vi": 0.62,
+          "zh": 0.6975
+        }
+      },
+      "mnli_mismatched_test": {
+        "n": 3000,
+        "accuracy": 0.9007,
+        "docs_per_sec": 1912.1
+      },
+      "anli_test": {
+        "n": 3200,
+        "accuracy": 0.5781,
+        "docs_per_sec": 1243.7
+      },
+      "wanli_test": {
+        "n": 3000,
+        "accuracy": 0.6453,
+        "docs_per_sec": 2494.6
+      }
+    },
+    "macro_accuracy": 0.6859
+  }
+}

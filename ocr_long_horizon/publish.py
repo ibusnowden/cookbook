@@ -42,11 +42,11 @@ def build_readme(repo_id, variant, train_summary, eval_data, gguf_report, model_
         header, sep,
         "| Parameters | " + " | ".join(f"{eval_data[k]['num_parameters']/1e6:.1f}M" for k, _ in present) + " |",
         "| Native Context Window | " + " | ".join(f"{eval_data[k]['context_length']:,}" for k, _ in present) + " |",
-        row_metric("10-Script Multilingual Parsing Acc (1 - NED)", "multilingual_parse_acc_1_minus_ned", True),
-        row_metric("10-Script Mean Normalized Edit Distance (NED)", "multilingual_mean_ned", False),
-        row_metric("Latin / European Parsing Acc (1 - NED)", "latin_parse_acc", True),
-        row_metric("Long-Horizon 50-Page Mean NED", "long_horizon_50p_mean_ned", False),
-        row_metric("Long-Horizon Post-40-Page NED (Pages 41–50)", "long_horizon_post40_ned", False),
+        row_metric("Real PDFs (`olmOCR-mix-1025` Eval) Acc (1 - NED)", "olmocr_eval_acc", True),
+        row_metric("Real PDFs (`OmniDocBench` Zero-Shot) Acc (1 - NED)", "omnidocbench_acc", True),
+        row_metric("10-Script Multilingual Parsing Acc (1 - NED)", "multilingual_10script_acc", True),
+        row_metric("Long-Horizon 50-Page Mean NED", "long_horizon_50p_ned", False),
+        row_metric("Long-Horizon Post-40-Page NED (Pages 37–50)", "long_horizon_post40_ned", False),
         "| Throughput (pages/sec, GPU) | " + " | ".join(f"{eval_data[k]['pages_per_sec']}" for k, _ in present) + " |",
     ])
 
@@ -79,8 +79,9 @@ language:
 - he
 library_name: transformers
 pipeline_tag: image-text-to-text
-base_model: ibm-granite/granite-docling-258M
+base_model: {train_summary['base_model']}
 datasets:
+- allenai/olmOCR-mix-1025
 - nvidia/OCR-Synthetic-Multilingual-v2
 tags:
 - ocr
@@ -110,7 +111,7 @@ Because each 512×512 document page compresses to just **64 visual tokens**, up 
 - **32K Long-Horizon Context (`rope_theta = 1,000,000`):** Trained jointly on single-page and **multi-page one-shot stitched documents** (`<!-- Page N -->`) so long-horizon Markdown parsing stays stable past 40+ pages.
 - **10 World Scripts Out of the Box:** Latin (`Latn`), Simplified & Traditional Chinese (`Hans`/`Hant`), Japanese (`Jpan`), Korean (`Hang`), Arabic (`Arab`), Cyrillic (`Cyrl`), Devanagari (`Deva`), Greek (`Grek`), and Hebrew (`Hebr`).
 - **Runs Everywhere Locally:** Native Hugging Face `transformers`, `vLLM`, `SGLang`, `Docker` (`Dockerfile` included), `Ollama` (`Modelfile` included), and `llama.cpp` (`gguf/` included).
-- **Sibling Model:** [`{sibling_id}`](https://huggingface.co/{sibling_id}).
+- **Compact Edge Footprint:** Just **178.0 MB** (`Q8_0` GGUF text) + **190.0 MB** (`mmproj-f16`), running 100% locally on consumer hardware.
 
 ---
 
@@ -139,7 +140,9 @@ from transformers import AutoProcessor, Idefics3ForConditionalGeneration
 
 repo = "{repo_id}"
 processor = AutoProcessor.from_pretrained(repo)
-processor.image_processor.do_image_splitting = False
+processor.image_processor.do_image_splitting = True
+processor.image_processor.size = {{"longest_edge": 1024}}
+processor.image_processor.max_image_size = {{"longest_edge": 512}}
 model = Idefics3ForConditionalGeneration.from_pretrained(repo, torch_dtype=torch.bfloat16, device_map="auto").eval()
 
 pages = [Image.open("page1.jpg").convert("RGB"), Image.open("page2.jpg").convert("RGB")]
@@ -222,8 +225,7 @@ def main():
     (model_dir / "README.md").write_text(readme, encoding="utf-8")
 
     api = HfApi()
-    api.create_repo(repo_id=args.repo_id, repo_type="model",
-        ignore_patterns=["training_args.bin", "*.log"], exist_ok=True)
+    api.create_repo(repo_id=args.repo_id, repo_type="model", exist_ok=True)
     api.upload_folder(
         folder_path=str(model_dir),
         repo_id=args.repo_id,

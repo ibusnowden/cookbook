@@ -32,27 +32,53 @@ def main():
     gguf_dir.mkdir(parents=True, exist_ok=True)
     py = sys.executable
 
+    # Ensure vocab_size >= max(tokenizer_id) + 1 (granite-docling ships with vocab_size=100352 & token 100352)
+    import shutil, tempfile
+    import torch
+    from transformers import AutoTokenizer, Idefics3ForConditionalGeneration
+
+    convert_dir = model_dir
+    tmp_dir_obj = None
+    cfg = json.loads((model_dir / "config.json").read_text())
+    tok = AutoTokenizer.from_pretrained(model_dir)
+    max_tid = max(tok.get_vocab().values())
+    t_vocab = cfg.get("text_config", {}).get("vocab_size", 0)
+    if max_tid >= t_vocab:
+        target_vocab = ((max_tid + 1 + 63) // 64) * 64
+        print(f"Padding text vocab_size {t_vocab} -> {target_vocab} (max_tid={max_tid}) in temp dir for GGUF...", flush=True)
+        tmp_dir_obj = tempfile.TemporaryDirectory()
+        convert_dir = Path(tmp_dir_obj.name) / "hf_padded"
+        shutil.copytree(model_dir, convert_dir, ignore=shutil.ignore_patterns("gguf", "gguf/*"))
+        m = Idefics3ForConditionalGeneration.from_pretrained(model_dir, torch_dtype=torch.bfloat16)
+        m.resize_token_embeddings(target_vocab)
+        m.config.text_config.vocab_size = target_vocab
+        m.save_pretrained(str(convert_dir))
+        del m
+
     report = {"gguf_exported": False, "mmproj_exported": False, "files": {}}
 
     # 1. Text decoder GGUF (Q8_0 & F16)
     q8_path = gguf_dir / f"{args.repo_name}-q8_0.gguf"
-    ok_q8, _ = run_cmd([py, CONVERTER, str(model_dir), "--outfile", str(q8_path), "--outtype", "q8_0"])
+    ok_q8, _ = run_cmd([py, CONVERTER, str(convert_dir), "--outfile", str(q8_path), "--outtype", "q8_0"])
     if ok_q8 and q8_path.exists():
         report["gguf_exported"] = True
         report["files"][q8_path.name] = round(q8_path.stat().st_size / 1e6, 1)
 
     f16_path = gguf_dir / f"{args.repo_name}-f16.gguf"
-    ok_f16, _ = run_cmd([py, CONVERTER, str(model_dir), "--outfile", str(f16_path), "--outtype", "f16"])
+    ok_f16, _ = run_cmd([py, CONVERTER, str(convert_dir), "--outfile", str(f16_path), "--outtype", "f16"])
     if ok_f16 and f16_path.exists():
         report["gguf_exported"] = True
         report["files"][f16_path.name] = round(f16_path.stat().st_size / 1e6, 1)
 
     # 2. Vision mmproj GGUF
     mmproj_path = gguf_dir / f"{args.repo_name}-mmproj-f16.gguf"
-    ok_mm, _ = run_cmd([py, CONVERTER, str(model_dir), "--mmproj", "--outfile", str(mmproj_path), "--outtype", "f16"])
+    ok_mm, _ = run_cmd([py, CONVERTER, str(convert_dir), "--mmproj", "--outfile", str(mmproj_path), "--outtype", "f16"])
     if ok_mm and mmproj_path.exists():
         report["mmproj_exported"] = True
         report["files"][mmproj_path.name] = round(mmproj_path.stat().st_size / 1e6, 1)
+
+    if tmp_dir_obj is not None:
+        tmp_dir_obj.cleanup()
 
     # 3. Ollama Modelfile
     modelfile = f"""FROM ./gguf/{q8_path.name if ok_q8 else f16_path.name}

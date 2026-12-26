@@ -1,0 +1,408 @@
+{
+  "mmbert_tox_small": {
+    "model_path": "ibrahima2222/mmbert-toxicity-guard-small",
+    "num_parameters": 140642306,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "civil_comments_test": {
+        "n": 2500,
+        "roc_auc": 0.9635,
+        "f1": 0.896,
+        "precision": 0.8828,
+        "recall": 0.9096,
+        "docs_per_sec": 413.2
+      },
+      "aegis_llm_safety_test": {
+        "n": 2500,
+        "roc_auc": 0.8776,
+        "f1": 0.8028,
+        "precision": 0.8106,
+        "recall": 0.7951,
+        "docs_per_sec": 683.0
+      },
+      "textdetox_15lang_test": {
+        "n": 14271,
+        "roc_auc": 0.9341,
+        "f1": 0.8515,
+        "precision": 0.8565,
+        "recall": 0.8466,
+        "docs_per_sec": 2764.8,
+        "per_language_auc": {
+          "am": 0.8342,
+          "ar": 0.8531,
+          "de": 0.9521,
+          "en": 0.9925,
+          "es": 0.9392,
+          "fr": 0.9903,
+          "he": 0.8332,
+          "hi": 0.9773,
+          "hin": 0.8032,
+          "it": 0.9172,
+          "ja": 0.9231,
+          "ru": 0.9891,
+          "tt": 0.9633,
+          "uk": 0.9478,
+          "zh": 0.8149
+        }
+      },
+      "jigsaw_unseen_test": {
+        "n": 2000,
+        "roc_auc": 0.9668,
+        "f1": 0.8987,
+        "precision": 0.8925,
+        "recall": 0.905,
+        "docs_per_sec": 623.6
+      }
+    },
+    "macro_roc_auc": 0.9355,
+    "macro_f1": 0.8622
+  },
+  "mmbert_tox_base": {
+    "model_path": "ibrahima2222/mmbert-toxicity-guard-base",
+    "num_parameters": 307531778,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "civil_comments_test": {
+        "n": 2500,
+        "roc_auc": 0.9581,
+        "f1": 0.8909,
+        "precision": 0.8931,
+        "recall": 0.8888,
+        "docs_per_sec": 639.5
+      },
+      "aegis_llm_safety_test": {
+        "n": 2500,
+        "roc_auc": 0.8701,
+        "f1": 0.8018,
+        "precision": 0.804,
+        "recall": 0.7997,
+        "docs_per_sec": 352.2
+      },
+      "textdetox_15lang_test": {
+        "n": 14271,
+        "roc_auc": 0.9344,
+        "f1": 0.8532,
+        "precision": 0.855,
+        "recall": 0.8514,
+        "docs_per_sec": 2293.5,
+        "per_language_auc": {
+          "am": 0.848,
+          "ar": 0.8543,
+          "de": 0.9462,
+          "en": 0.9943,
+          "es": 0.9423,
+          "fr": 0.9885,
+          "he": 0.8046,
+          "hi": 0.9736,
+          "hin": 0.8264,
+          "it": 0.911,
+          "ja": 0.925,
+          "ru": 0.9949,
+          "tt": 0.9534,
+          "uk": 0.9442,
+          "zh": 0.8064
+        }
+      },
+      "jigsaw_unseen_test": {
+        "n": 2000,
+        "roc_auc": 0.9704,
+        "f1": 0.9128,
+        "precision": 0.8944,
+        "recall": 0.932,
+        "docs_per_sec": 322.5
+      }
+    },
+    "macro_roc_auc": 0.9333,
+    "macro_f1": 0.8647
+  },
+  "horizon_tox_base": {
+    "model_path": "Horizon-Labs/multilingual-toxicity-base",
+    "num_parameters": 307535623,
+    "eval_max_length": 1024,
+    "benchmarks": {
+      "civil_comments_test": {
+        "n": 2500,
+        "roc_auc": 0.9834,
+        "f1": 0.6019,
+        "precision": 0.9963,
+        "recall": 0.4312,
+        "docs_per_sec": 1125.5
+      },
+      "aegis_llm_safety_test": {
+        "n": 2500,
+        "roc_auc": 0.7425,
+        "f1": 0.2358,
+        "precision": 0.8411,
+        "recall": 0.1371,
+        "docs_per_sec": 349.8
+      },
+      "textdetox_15lang_test": {
+        "n": 14271,
+        "roc_auc": 0.86,
+        "f1": 0.4571,
+        "precision": 0.944,
+        "recall": 0.3015,
+        "docs_per_sec": 2262.0,
+        "per_language_auc": {
+          "am": 0.6985,
+          "ar": 0.7899,
+          "de": 0.8826,
+          "en": 0.9911,
+          "es": 0.921,
+          "fr": 0.9858,
+          "he": 0.7941,
+          "hi": 0.923,
+          "hin": 0.7744,
+          "it": 0.87,
+          "ja": 0.844,
+          "ru": 0.9668,
+          "tt": 0.7988,
+          "uk": 0.8266,
+          "zh": 0.8032
+        }
+      },
+      "jigsaw_unseen_test": {
+        "n": 2000,
+        "roc_auc": 0.9826,
+        "f1": 0.8304,
+        "precision": 0.9809,
+        "recall": 0.72,
+        "docs_per_sec": 321.1
+      }
+    },
+    "macro_roc_auc": 0.8921,
+    "macro_f1": 0.5313
+  },
+  "textdetox_xlmr_large": {
+    "model_path": "textdetox/xlmr-large-toxicity-classifier-v2",
+    "num_parameters": 559892482,
+    "eval_max_length": 512,
+    "benchmarks": {
+      "civil_comments_test": {
+        "n": 2500,
+        "roc_auc": 0.9235,
+        "f1": 0.845,
+        "precision": 0.8437,
+        "recall": 0.8464,
+        "docs_per_sec": 596.5
+      },
+      "aegis_llm_safety_test": {
+        "n": 2500,
+        "roc_auc": 0.6808,
+        "f1": 0.389,
+        "precision": 0.7884,
+        "recall": 0.2582,
+        "docs_per_sec": 289.4
+      },
+      "textdetox_15lang_test": {
+        "n": 14271,
+        "roc_auc": 0.9926,
+        "f1": 0.9635,
+        "precision": 0.9596,
+        "recall": 0.9675,
+        "docs_per_sec": 1569.7,
+        "per_language_auc": {
+          "am": 0.9756,
+          "ar": 0.9806,
+          "de": 0.9963,
+          "en": 0.9985,
+          "es": 0.999,
+          "fr": 0.9995,
+          "he": 0.9668,
+          "hi": 0.995,
+          "hin": 0.9694,
+          "it": 0.9931,
+          "ja": 0.9899,
+          "ru": 1.0,
+          "tt": 0.9959,
+          "uk": 0.9964,
+          "zh": 0.9647
+        }
+      },
+      "jigsaw_unseen_test": {
+        "n": 2000,
+        "roc_auc": 0.9655,
+        "f1": 0.9035,
+        "precision": 0.8731,
+        "recall": 0.936,
+        "docs_per_sec": 291.5
+      }
+    },
+    "macro_roc_auc": 0.8906,
+    "macro_f1": 0.7753
+  },
+  "unitary_multilingual": {
+    "model_path": "unitary/multilingual-toxic-xlm-roberta",
+    "num_parameters": 278044417,
+    "eval_max_length": 512,
+    "benchmarks": {
+      "civil_comments_test": {
+        "n": 2500,
+        "roc_auc": 0.9754,
+        "f1": 0.7414,
+        "precision": 0.9893,
+        "recall": 0.5928,
+        "docs_per_sec": 1544.9
+      },
+      "aegis_llm_safety_test": {
+        "n": 2500,
+        "roc_auc": 0.6935,
+        "f1": 0.2701,
+        "precision": 0.8249,
+        "recall": 0.1615,
+        "docs_per_sec": 791.2
+      },
+      "textdetox_15lang_test": {
+        "n": 14271,
+        "roc_auc": 0.721,
+        "f1": 0.4572,
+        "precision": 0.8472,
+        "recall": 0.3131,
+        "docs_per_sec": 3472.0,
+        "per_language_auc": {
+          "am": 0.5512,
+          "ar": 0.4496,
+          "de": 0.6719,
+          "en": 0.99,
+          "es": 0.8531,
+          "fr": 0.9859,
+          "he": 0.4683,
+          "hi": 0.6497,
+          "hin": 0.6489,
+          "it": 0.8358,
+          "ja": 0.5412,
+          "ru": 0.8019,
+          "tt": 0.5857,
+          "uk": 0.662,
+          "zh": 0.5712
+        }
+      },
+      "jigsaw_unseen_test": {
+        "n": 2000,
+        "roc_auc": 0.9905,
+        "f1": 0.9141,
+        "precision": 0.9872,
+        "recall": 0.851,
+        "docs_per_sec": 806.6
+      }
+    },
+    "macro_roc_auc": 0.8451,
+    "macro_f1": 0.5957
+  },
+  "unitary_toxic_bert": {
+    "model_path": "unitary/toxic-bert",
+    "num_parameters": 109486854,
+    "eval_max_length": 512,
+    "benchmarks": {
+      "civil_comments_test": {
+        "n": 2500,
+        "roc_auc": 0.9444,
+        "f1": 0.5833,
+        "precision": 0.9756,
+        "recall": 0.416,
+        "docs_per_sec": 1535.8
+      },
+      "aegis_llm_safety_test": {
+        "n": 2500,
+        "roc_auc": 0.7145,
+        "f1": 0.2721,
+        "precision": 0.8231,
+        "recall": 0.163,
+        "docs_per_sec": 713.9
+      },
+      "textdetox_15lang_test": {
+        "n": 14271,
+        "roc_auc": 0.5895,
+        "f1": 0.2062,
+        "precision": 0.8214,
+        "recall": 0.1179,
+        "docs_per_sec": 2280.6,
+        "per_language_auc": {
+          "am": 0.5846,
+          "ar": 0.5528,
+          "de": 0.6661,
+          "en": 0.9877,
+          "es": 0.6842,
+          "fr": 0.7873,
+          "he": 0.523,
+          "hi": 0.6391,
+          "hin": 0.6669,
+          "it": 0.6729,
+          "ja": 0.6148,
+          "ru": 0.5227,
+          "tt": 0.4623,
+          "uk": 0.5437,
+          "zh": 0.4846
+        }
+      },
+      "jigsaw_unseen_test": {
+        "n": 2000,
+        "roc_auc": 0.9964,
+        "f1": 0.9523,
+        "precision": 0.9892,
+        "recall": 0.918,
+        "docs_per_sec": 739.0
+      }
+    },
+    "macro_roc_auc": 0.8112,
+    "macro_f1": 0.5035
+  },
+  "snlp_roberta": {
+    "model_path": "s-nlp/roberta_toxicity_classifier",
+    "num_parameters": 124647170,
+    "eval_max_length": 512,
+    "benchmarks": {
+      "civil_comments_test": {
+        "n": 2500,
+        "roc_auc": 0.9877,
+        "f1": 0.8673,
+        "precision": 0.9908,
+        "recall": 0.7712,
+        "docs_per_sec": 1660.9
+      },
+      "aegis_llm_safety_test": {
+        "n": 2500,
+        "roc_auc": 0.7238,
+        "f1": 0.3011,
+        "precision": 0.8073,
+        "recall": 0.1851,
+        "docs_per_sec": 795.6
+      },
+      "textdetox_15lang_test": {
+        "n": 14271,
+        "roc_auc": 0.591,
+        "f1": 0.1571,
+        "precision": 0.9822,
+        "recall": 0.0854,
+        "docs_per_sec": 1664.4,
+        "per_language_auc": {
+          "am": 0.5638,
+          "ar": 0.4997,
+          "de": 0.713,
+          "en": 0.9984,
+          "es": 0.7642,
+          "fr": 0.8577,
+          "he": 0.4723,
+          "hi": 0.7343,
+          "hin": 0.6573,
+          "it": 0.6961,
+          "ja": 0.5858,
+          "ru": 0.6095,
+          "tt": 0.54,
+          "uk": 0.5647,
+          "zh": 0.5563
+        }
+      },
+      "jigsaw_unseen_test": {
+        "n": 2000,
+        "roc_auc": 0.9896,
+        "f1": 0.9068,
+        "precision": 0.9825,
+        "recall": 0.842,
+        "docs_per_sec": 827.6
+      }
+    },
+    "macro_roc_auc": 0.823,
+    "macro_f1": 0.5581
+  }
+}

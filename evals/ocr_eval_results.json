@@ -1,0 +1,80 @@
+{
+  "ocr_258m": {
+    "model_path": "ibrahima2222/ocr-long-horizon-258m",
+    "num_parameters": 257517120,
+    "context_length": 32768,
+    "omnidocbench_acc": 0.4407,
+    "omnidocbench_ned": 0.5593,
+    "olmocr_eval_acc": 0.8196,
+    "olmocr_eval_ned": 0.1804,
+    "multilingual_10script_acc": 0.418,
+    "multilingual_10script_ned": 0.582,
+    "per_script_acc": {
+      "Arab": 0.4147,
+      "Cyrl": 0.3523,
+      "Deva": 0.3867,
+      "Grek": 0.4598,
+      "Hang": 0.456,
+      "Hans": 0.0867,
+      "Hant": 0.238,
+      "Hebr": 0.457,
+      "Jpan": 0.5268,
+      "Latn": 0.8021
+    },
+    "pages_per_sec": 0.08,
+    "long_horizon_50p_ned": 0.4859,
+    "long_horizon_post40_ned": 0.469
+  },
+  "granite_docling_258m": {
+    "model_path": "ibm-granite/granite-docling-258M",
+    "num_parameters": 257517120,
+    "context_length": 8192,
+    "omnidocbench_acc": 0.5174,
+    "omnidocbench_ned": 0.4826,
+    "olmocr_eval_acc": 0.7522,
+    "olmocr_eval_ned": 0.2478,
+    "multilingual_10script_acc": 0.2163,
+    "multilingual_10script_ned": 0.7837,
+    "per_script_acc": {
+      "Arab": 0.1103,
+      "Cyrl": 0.1165,
+      "Deva": 0.0141,
+      "Grek": 0.2688,
+      "Hang": 0.1357,
+      "Hans": 0.008,
+      "Hant": 0.2699,
+      "Hebr": 0.0414,
+      "Jpan": 0.4273,
+      "Latn": 0.7705
+    },
+    "pages_per_sec": 0.03,
+    "long_horizon_50p_ned": null,
+    "long_horizon_post40_ned": null
+  },
+  "smolvlm_256m": {
+    "model_path": "HuggingFaceTB/SmolVLM-256M-Instruct",
+    "num_parameters": 256484928,
+    "context_length": 8192,
+    "omnidocbench_acc": 0.0992,
+    "omnidocbench_ned": 0.9008,
+    "olmocr_eval_acc": 0.2066,
+    "olmocr_eval_ned": 0.7934,
+    "multilingual_10script_acc": 0.0569,
+    "multilingual_10script_ned": 0.9431,
+    "per_script_acc": {
+      "Arab": 0.0402,
+      "Cyrl": 0.0389,
+      "Deva": 0.0862,
+      "Grek": 0.0405,
+      "Hang": 0.0158,
+      "Hans": 0.0348,
+      "Hant": 0.0324,
+      "Hebr": 0.0149,
+      "Jpan": 0.0196,
+      "Latn": 0.2459
+    },
+    "pages_per_sec": 0.1,
+    "long_horizon_50p_ned": 0.8677,
+    "long_horizon_post40_ned": 0.7846
+  }
+}
